@@ -147623,5 +147623,147 @@
         "One or more source values conflict with existing catalogue data."
       ]
     }
+  },
+  {
+    "id": "the-light-at-the-edge-of-the-world-1971",
+    "title": "The Light at the Edge of the World",
+    "original_title": "The Light at the Edge of the World",
+    "year": 1971,
+    "release_date": "1971-07-16",
+    "release_date_notes": "July 16, 1971 per Wikipedia, which does not give the country",
+    "film_type": "Feature film",
+    "runtime_minutes": 120,
+    "countries": [
+      "Spain",
+      "United States of America"
+    ],
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "studios": [
+      "The Bryna Company",
+      "Jet Films",
+      "Triumfilms"
+    ],
+    "directors": [
+      "Kevin Billington"
+    ],
+    "writers": [
+      "Tom Rowe",
+      "Rachel Billington"
+    ],
+    "cast": [
+      {
+        "actor": "Kirk Douglas",
+        "character": "Will Denton",
+        "original_text": "Kirk Douglas as Will Denton"
+      },
+      {
+        "actor": "Yul Brynner",
+        "character": "Jonathan Kongre",
+        "original_text": "Yul Brynner as Jonathan Kongre"
+      },
+      {
+        "actor": "Samantha Eggar",
+        "character": "Arabella",
+        "original_text": "Samantha Eggar as Arabella"
+      },
+      {
+        "actor": "Jean-Claude Drouot",
+        "character": "Virgilio",
+        "original_text": "Jean-Claude Drouot as Virgilio"
+      },
+      {
+        "actor": "Fernando Rey",
+        "character": "Captain Moriz",
+        "original_text": "Fernando Rey as Captain Moriz"
+      },
+      {
+        "actor": "Renato Salvatori",
+        "character": "Montefiore",
+        "original_text": "Renato Salvatori as Montefiore"
+      },
+      {
+        "actor": "Massimo Ranieri",
+        "character": "Felipe",
+        "original_text": "Massimo Ranieri as Felipe"
+      },
+      {
+        "actor": "Aldo Sambrell",
+        "character": "Tarcante",
+        "original_text": "Aldo Sambrell as Tarcante"
+      },
+      {
+        "actor": "Tito García",
+        "character": "Emilio",
+        "original_text": "Tito García as Emilio"
+      },
+      {
+        "actor": "Víctor Israel",
+        "character": "Das Mortes",
+        "original_text": "Víctor Israel as Das Mortes"
+      }
+    ],
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "historical_periods": [
+      "Nineteenth century"
+    ],
+    "historical_figures": [],
+    "maritime_categories": [
+      "Piracy",
+      "Shipwreck",
+      "Lighthouse and lifesaving"
+    ],
+    "maritime_topics": [
+      "wrecking"
+    ],
+    "vessels": [],
+    "bodies_of_water": [
+      "South Atlantic"
+    ],
+    "ports_and_locations": [
+      "Tierra del Fuego",
+      "Cape Horn"
+    ],
+    "maritime_occupations": [
+      "lighthouse keeper",
+      "captain",
+      "pirate"
+    ],
+    "based_on": {
+      "type": "novel",
+      "title": "The Lighthouse at the End of the World",
+      "author": "Jules Verne"
+    },
+    "music": {
+      "composers": [
+        "Piero Piccioni"
+      ],
+      "songs_or_themes": [],
+      "notes": []
+    },
+    "awards": [],
+    "watch_links": [],
+    "maritime_connections": "Set in 1865 at an isolated lighthouse on a fictional island near Tierra del Fuego, close to the busy Cape Horn shipping route. A band of pirates kills two of the three keepers and puts out the light so that passing ships will run onto the rocks and can be looted. The surviving keeper, Will Denton, fights back from hiding with the help of a shipwreck survivor. The film deals with wrecking, piracy and the importance of lighthouses to ships rounding the Horn.",
+    "reflection": "A very poor movie. I agree with the critics who wrote: The Philadelphia Inquirer declared “the adventure film is corrupted beyond redemption by a bloodthirsty movie like The Light at the End of the World... utterly lacking the kind of excitement a kid would hope for.. instead the audience is treated to a variety of tortures.” “Too violent for women and children” said the Daily News. The San Francisco Examiner called it “a cruel, stupid and brutally violent film” that “mindlessly exploits viciousness and depravity.” The Los Angeles Times felt it was “too long by at least 20 minute, the picture becomes silly and boring.”",
+    "review_notes": [
+      "Drafted from Wikipedia: https://en.wikipedia.org/wiki/The_Light_at_the_Edge_of_the_World",
+      "Runtime differs by source: 120 minutes on Wikipedia, 128 minutes on IMDb (tt0067345)"
+    ],
+    "legacy_record": {},
+    "enrichment": {
+      "status": null,
+      "processed_at": null,
+      "match": {},
+      "sources": [],
+      "field_provenance": {},
+      "changes": [],
+      "conflicts": [],
+      "review_notes": []
+    }
   }
 ]
