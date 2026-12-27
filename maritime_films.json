@@ -8900,7 +8900,8 @@
     "historical_figures": [],
     "maritime_categories": [
       "Whaling",
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -9659,7 +9660,9 @@
     "historical_periods": [],
     "historical_figures": [],
     "maritime_categories": [
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny",
+      "Slavery"
     ],
     "maritime_topics": [
       "mutiny"
@@ -13115,7 +13118,8 @@
     "historical_periods": [],
     "historical_figures": [],
     "maritime_categories": [
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -15468,7 +15472,8 @@
     "historical_figures": [],
     "maritime_categories": [
       "Naval warfare",
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -24562,7 +24567,8 @@
     "historical_periods": [],
     "historical_figures": [],
     "maritime_categories": [
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -29495,7 +29501,8 @@
     "historical_figures": [],
     "maritime_categories": [
       "Whaling",
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -34619,7 +34626,8 @@
     "historical_periods": [],
     "historical_figures": [],
     "maritime_categories": [
-      "Ocean survival"
+      "Ocean survival",
+      "Slavery"
     ],
     "maritime_topics": [],
     "vessels": [],
@@ -54837,7 +54845,9 @@
     ],
     "historical_periods": [],
     "historical_figures": [],
-    "maritime_categories": [],
+    "maritime_categories": [
+      "Slavery"
+    ],
     "maritime_topics": [],
     "vessels": [],
     "bodies_of_water": [],
@@ -54931,7 +54941,9 @@
     "genres": [],
     "historical_periods": [],
     "historical_figures": [],
-    "maritime_categories": [],
+    "maritime_categories": [
+      "Slavery"
+    ],
     "maritime_topics": [],
     "vessels": [],
     "bodies_of_water": [],
@@ -59366,7 +59378,9 @@
     "genres": [],
     "historical_periods": [],
     "historical_figures": [],
-    "maritime_categories": [],
+    "maritime_categories": [
+      "Mutiny"
+    ],
     "maritime_topics": [],
     "vessels": [],
     "bodies_of_water": [],
@@ -59550,7 +59564,9 @@
     ],
     "historical_periods": [],
     "historical_figures": [],
-    "maritime_categories": [],
+    "maritime_categories": [
+      "Mutiny"
+    ],
     "maritime_topics": [],
     "vessels": [],
     "bodies_of_water": [],
@@ -60287,7 +60303,8 @@
     "historical_periods": [],
     "historical_figures": [],
     "maritime_categories": [
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -74350,7 +74367,9 @@
     "historical_periods": [],
     "historical_figures": [],
     "maritime_categories": [
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny",
+      "Slavery"
     ],
     "maritime_topics": [
       "mutiny"
@@ -78167,7 +78186,8 @@
     ],
     "historical_figures": [],
     "maritime_categories": [
-      "Fishing"
+      "Fishing",
+      "Slavery"
     ],
     "maritime_topics": [],
     "vessels": [],
@@ -80585,7 +80605,8 @@
     ],
     "historical_figures": [],
     "maritime_categories": [
-      "Colonization and imperial expansion"
+      "Colonization and imperial expansion",
+      "Slavery"
     ],
     "maritime_topics": [],
     "vessels": [],
@@ -85397,7 +85418,8 @@
       "Captain William Bligh"
     ],
     "maritime_categories": [
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -86915,7 +86937,8 @@
     "historical_periods": [],
     "historical_figures": [],
     "maritime_categories": [
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -89095,7 +89118,8 @@
     "historical_periods": [],
     "historical_figures": [],
     "maritime_categories": [
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -95224,7 +95248,8 @@
     "historical_figures": [],
     "maritime_categories": [
       "Naval warfare",
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -104805,7 +104830,8 @@
     "historical_periods": [],
     "historical_figures": [],
     "maritime_categories": [
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -118326,7 +118352,8 @@
     "maritime_categories": [
       "Piracy",
       "Ocean voyage",
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -120558,7 +120585,8 @@
     "historical_figures": [],
     "maritime_categories": [
       "Naval warfare",
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
@@ -136412,7 +136440,8 @@
     "historical_figures": [],
     "maritime_categories": [
       "Yachting and recreation",
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
