@@ -143,4 +143,5 @@ Replace the sample objects in `cast`, `vessels`, `awards` and `watch_links`, or 
 
 ## Git
 
-- Commit or push only when I ask, and use a branch rather than `main`.
+- Approved films go straight to `main`: once I say yes to a film entry (Rule 1) and the checks above pass, commit it and push to `main`. No branch or second confirmation is needed.
+- For all other changes, commit or push only when I ask, and use a branch rather than `main`.
