@@ -5,7 +5,7 @@ It uses a NoSQL / Semi-Structured data framework, which are approaches for stori
 
 NoSQL originally meant “No SQL,” but is now more commonly interpreted as “Not Only SQL,” reflecting the idea that these databases complement rather than replace traditional relational databases. NoSQL databases are designed to handle flexible schemas, large-scale data, high-speed access, distributed computing environments, and complex or evolving data structures that may not fit neatly into fixed tables. 
 
-The JSON format was used for this movie database. Although it is meant to be uploaded to a chatbot and then queried, it can easily converted to a .CSV file using python, and then uploaded into a spreadsheet. 
+The JSON format was used for this movie database. Although it is meant to be uploaded to a chatbot and then queried, it can easily be converted to a .CSV file using python, and then uploaded into a spreadsheet. 
 
 
 # Data structure
@@ -179,6 +179,11 @@ Each json entry is of the form presented in this example:
   }
 ```
 
+The example leaves out two longer fields that every existing entry also has:
+
+- `legacy_record`: the film's original entry, from before the catalogue was restructured.
+- `enrichment`: a record of the details added automatically from IMDb and TMDB, including sources, match confidence and conflicts.
+
 
 # Usage and Idea for prompts
 
@@ -207,10 +212,10 @@ Upload the maritime_films.json into your chatbot.
 
 ## Method One
 
-The approach is to edit the maritime-films.json file to establish your own maritime movies database. 
+The approach is to edit the maritime_films.json file to establish your own maritime movies database. 
 1. Clone this repository or simply download the .json file.
-3. Open the .json file in a text editor
-4. Paste the new record at the bottom of the file (don't forget the preceding comma), using this template:
+2. Open the .json file in a text editor
+3. Paste the new record at the bottom of the file (don't forget the preceding comma), using this template:
 
 ```json
 {
@@ -299,7 +304,7 @@ The approach is to edit the maritime-films.json file to establish your own marit
       "year": [Integer or null],
       "category": "[String or null]",
       "recipient": "[String or null]",
-      "result": "[String or null]",
+      "result": "[Won, Nominated, Finalist, Honored or null]",
       "original_text": "[String]"
     }
   ],
@@ -314,13 +319,30 @@ The approach is to edit the maritime-films.json file to establish your own marit
   "reflection": "[String or null]",
   "review_notes": [
     "[String]"
-  ]
+  ],
+  "legacy_record": {},
+  "enrichment": {
+    "status": null,
+    "processed_at": null,
+    "match": {},
+    "sources": [],
+    "field_provenance": {},
+    "changes": [],
+    "conflicts": [],
+    "review_notes": []
+  }
 }
 ```
 
+Notes on the template:
+
+- Every field is required. Use `null` or `[]` for anything unknown.
+- Leave `legacy_record` and `enrichment` exactly as shown.
+- `maritime_categories` accepts only the values listed in the [schema](quality_control/maritime_films_enriched_schema.json), such as "Naval warfare", "Mutiny" or "Shipwreck".
+
 ## Method Two
 
-The approach is to let AI edit the maritime-films.json file. 
+The approach is to let AI edit the maritime_films.json file. 
 1. Clone this repository or simply download the .json file.
-2. Upload the maritime-films.json file into a chatbot and then paste the blank template into a chatbot along with the name of the movie and have it fill in the key values, then double check them. AI can often writes insightful reflections but it is better to add some of you own thoughts. 
-3. Have AI merge your completed template and the maritime-films.json
+2. Upload the maritime_films.json file into a chatbot and then paste the blank template into a chatbot along with the name of the movie and have it fill in the key values, then double check them. AI can often write insightful reflections but it is better to add some of your own thoughts. 
+3. Have AI merge your completed template and the maritime_films.json
