@@ -320,7 +320,7 @@ The approach is to edit the maritime-films.json file to establish your own marit
 
 ## Method Two
 
-The approach is to lot AI edit the maritime-films.json file. 
+The approach is to let AI edit the maritime-films.json file. 
 1. Clone this repository or simply download the .json file.
 2. Upload the maritime-films.json file into a chatbot and then paste the blank template into a chatbot along with the name of the movie and have it fill in the key values, then double check them. AI can often writes insightful reflections but it is better to add some of you own thoughts. 
 3. Have AI merge your completed template and the maritime-films.json
