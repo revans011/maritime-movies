@@ -136312,10 +136312,10 @@
   {
     "id": "the-mutiny-of-the-elsinore-1937",
     "title": "The Mutiny of the Elsinore",
-    "original_title": "The Mutiny Of The Elsinore",
+    "original_title": "The Mutiny of the Elsinore",
     "year": 1937,
     "release_date": "1937-09-03",
-    "release_date_notes": null,
+    "release_date_notes": "September 3, 1937 per Wikipedia, which does not give the country",
     "film_type": "Feature film",
     "runtime_minutes": 79,
     "countries": [
@@ -136325,47 +136325,30 @@
       "English"
     ],
     "studios": [
-      "John Argyle Productions",
-      "Associated British Film Distributors"
+      "John Argyle Productions"
     ],
     "directors": [
       "Roy Lockwood"
     ],
     "writers": [
       "Beaufoy Milton",
-      "Walter Summers",
-      "Jack London"
+      "Walter Summers"
     ],
     "cast": [
       {
-        "actor": null,
-        "character": null,
-        "original_text": "Paul Lukas"
+        "actor": "Lyn Harding",
+        "character": "Mr Pike",
+        "original_text": "Lyn Harding as Mr Pike"
       },
       {
-        "actor": null,
-        "character": null,
-        "original_text": "Lyn Harding"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Kathleen Kelly"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Clifford Evans"
+        "actor": "Jiro Soneya",
+        "character": "Wada",
+        "original_text": "Jiro Soneya as Wada"
       },
       {
         "actor": "Paul Lukas",
-        "character": "Jack Pathurst",
-        "original_text": "Paul Lukas as Jack Pathurst"
-      },
-      {
-        "actor": "Lyn Harding",
-        "character": "Mr. Pike",
-        "original_text": "Lyn Harding as Mr. Pike"
+        "character": "Jack Pethurst",
+        "original_text": "Paul Lukas as Jack Pethurst"
       },
       {
         "actor": "Kathleen Kelly",
@@ -136373,9 +136356,9 @@
         "original_text": "Kathleen Kelly as Margaret West"
       },
       {
-        "actor": "Clifford Evans",
-        "character": "Bert Rhyne",
-        "original_text": "Clifford Evans as Bert Rhyne"
+        "actor": "Graham Soutten",
+        "character": "Sidney Waltham",
+        "original_text": "Graham Soutten as Sidney Waltham"
       },
       {
         "actor": "Michael Martin Harvey",
@@ -136383,19 +136366,19 @@
         "original_text": "Michael Martin Harvey as Charles Davis"
       },
       {
-        "actor": "William Devlin",
-        "character": "O'Sullivan",
-        "original_text": "William Devlin as O'Sullivan"
-      },
-      {
-        "actor": "Graham Soutten",
-        "character": "Mr. Mellaire",
-        "original_text": "Graham Soutten as Mr. Mellaire"
+        "actor": "Clifford Evans",
+        "character": "Bert Rhyne",
+        "original_text": "Clifford Evans as Bert Rhyne"
       },
       {
         "actor": "Conway Dixon",
-        "character": "Capt. West",
-        "original_text": "Conway Dixon as Capt. West"
+        "character": "Captain West",
+        "original_text": "Conway Dixon as Captain West"
+      },
+      {
+        "actor": "Tony Sympson",
+        "character": "Shorty Peabody",
+        "original_text": "Tony Sympson as Shorty Peabody"
       },
       {
         "actor": "Pat Noonan",
@@ -136403,9 +136386,9 @@
         "original_text": "Pat Noonan as Murphy"
       },
       {
-        "actor": "Tony Sympson",
-        "character": "Shorty",
-        "original_text": "Tony Sympson as Shorty"
+        "actor": "Alec Fraser",
+        "character": "Benson",
+        "original_text": "Alec Fraser as Benson"
       },
       {
         "actor": "Hamilton Keene",
@@ -136413,82 +136396,79 @@
         "original_text": "Hamilton Keene as Twist"
       },
       {
-        "actor": "Alec Fraser",
-        "character": "Benson",
-        "original_text": "Alec Fraser as Benson"
-      },
-      {
-        "actor": "Jiro Soneya",
-        "character": "Wada, the Cabin Boy",
-        "original_text": "Jiro Soneya as Wada, the Cabin Boy"
-      },
-      {
-        "actor": "Jack May",
-        "character": "Deckhand",
-        "original_text": "Jack May as Deckhand"
+        "actor": "William Devlin",
+        "character": "O'Sullivan",
+        "original_text": "William Devlin as O'Sullivan"
       }
     ],
     "genres": [
-      "Thriller",
       "Action",
       "Adventure",
-      "Crime",
-      "Drama",
-      "Romance"
+      "Crime"
     ],
     "historical_periods": [],
     "historical_figures": [],
     "maritime_categories": [
-      "Yachting and recreation",
-      "Maritime law and crime",
+      "Ocean voyage",
       "Mutiny"
     ],
     "maritime_topics": [
       "mutiny"
     ],
-    "vessels": [],
+    "vessels": [
+      {
+        "name": "Elsinore",
+        "type": "sailing ship",
+        "fictional": true,
+        "original_text": null
+      },
+      {
+        "name": "Padua",
+        "type": "four-masted barque",
+        "fictional": false,
+        "original_text": "Real ship used for location filming at Funchal; now the Russian training ship Kruzenshtern"
+      }
+    ],
     "bodies_of_water": [],
     "ports_and_locations": [
-      "London"
+      "Funchal"
     ],
     "maritime_occupations": [
-      "captain"
+      "captain",
+      "sailor"
     ],
     "based_on": {
-      "type": "unspecified source",
-      "title": "Jack London's novel The Mutiny of the Elsinore (published as Captain Walter Summers) Set aboard a four-masted sailing vessel bound for San Francisco A writer-passenger (Lukas) is drawn into a mutiny against the captain",
-      "author": "a brutal mate and a crew of criminals Previously filmed as a silent in 1920 and in French in 1936 The sailing ship itself — rigging, decks, the hierarchy of mate and captain — is the primary setting A low-budget British adaptation of Jack London's nautical thriller that punches well above its budget, partly because the source material is strong and partly because Lyn Harding's physically imposing performance as the brutal Mate Pike elevates the whole picture"
+      "type": "novel",
+      "title": "The Mutiny of the Elsinore",
+      "author": "Jack London"
     },
     "music": {
-      "composers": [],
-      "songs_or_themes": [],
-      "notes": [
+      "composers": [
         "Guy Jones"
-      ]
+      ],
+      "songs_or_themes": [],
+      "notes": []
     },
     "awards": [],
     "watch_links": [
       {
+        "url": "https://www.youtube.com/watch?v=0SIyWRJdK_Y",
+        "platform": "YouTube",
+        "notes": "Linked from Wikipedia as the full film; not checked"
+      },
+      {
         "url": "https://tubitv.com/movies/100021055/the-mutiny-of-the-elsinore",
-        "platform": null,
-        "notes": null
+        "platform": "Tubi",
+        "notes": "From the existing catalogue record; not checked"
       }
     ],
-    "maritime_connections": [
-      "Based on Jack London's novel The Mutiny of the Elsinore (published as Captain Walter Summers)",
-      "Set aboard a four-masted sailing vessel bound for San Francisco",
-      "A writer-passenger (Lukas) is drawn into a mutiny against the captain by a brutal mate and a crew of criminals",
-      "Previously filmed as a silent in 1920 and in French in 1936",
-      "The sailing ship itself — rigging, decks, the hierarchy of mate and captain — is the primary setting"
-    ],
-    "reflection": "A low-budget British adaptation of Jack London's nautical thriller that punches well above its budget, partly because the source material is strong and partly because Lyn Harding's physically imposing performance as the brutal Mate Pike elevates the whole picture. Paul Lukas in a fancy suit among roughnecks is an odd casting choice, but it works. The sailing ship photography is the film's real asset: this is one of the few 1930s films that actually depicts an era of sail with any authenticity. Director Roy Lockwood was better known as a radio broadcaster and yachting journalist, which may explain why the seamanship details hold up.",
+    "maritime_connections": "Set aboard a sailing ship where the crew mutinies against a brutal mate. After the captain is murdered, a writer travelling as a passenger is asked to take over. Location scenes were filmed at Funchal aboard the Padua, a real four-masted barque built in 1926 that still sails as the Russian training ship Kruzenshtern. Based on Jack London's 1914 novel, which drew partly on his own 1912 voyage around Cape Horn in the Dirigo. The novel had already been filmed as an American silent in 1920 and in France in 1936.",
+    "reflection": "A low-budget British adaptation of Jack London's nautical thriller that punches well above its budget, partly because the source material is strong and partly because Lyn Harding's physically imposing performance as the brutal Mate Pike elevates the whole picture. Paul Lukas in a fancy suit among roughnecks is an odd casting choice, but it works. However, it is a stretch to see him take command of the ship with no sailing experience. Plus, the movie ends abruptly. The sailing ship photography is the film's real asset: this is one of the few 1930s films that actually depicts an era of sail with any authenticity. Director Roy Lockwood was better known as a radio broadcaster and yachting journalist, which may explain why the seamanship details hold up.\n\nThis movie is worth watching for the real sailing action aboard a square rigger. Of course, some scenes are funny because, for example, liquor in a bottle isn't swishing from side to side, but there are real scenes of early 20th century sailing. In one scene, the character Jack Pethurst (Paul Lukas, Professor Aronnax in Disney's 20,000 Leagues Under the Sea, 1954) target practices with his rifle on dolphins. That kind of thing was not \"wrong\" in early 20th century films. In Down to the Sea in Ships, the actors apparently practiced harpooning on dolphins.",
     "review_notes": [
-      "maritime_connections: Original field is an array; preserved exactly rather than coercing protected text.",
-      "cast: Could not confidently separate actor and character in 'Paul Lukas'.",
-      "cast: Could not confidently separate actor and character in 'Lyn Harding'.",
-      "cast: Could not confidently separate actor and character in 'Kathleen Kelly'.",
-      "cast: Could not confidently separate actor and character in 'Clifford Evans'.",
-      "music: Original music field was not an array."
+      "Drafted from Wikipedia: https://en.wikipedia.org/wiki/The_Mutiny_of_the_Elsinore_(1937_film)",
+      "Funchal is a filming location, not a confirmed story setting",
+      "Character names differ by source: Wikipedia has Jack Pethurst and Sidney Waltham; the earlier IMDb/TMDB enrichment has Jack Pathurst and Mr. Mellaire",
+      "Runtime differs by source: 79 minutes on Wikipedia and in the IMDb dataset; the earlier enrichment recorded a conflicting value of 73 minutes"
     ],
     "legacy_record": {
       "title": "The Mutiny of the Elsinore",
