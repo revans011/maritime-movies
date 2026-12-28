@@ -187,7 +187,34 @@ The example leaves out two longer fields that every existing entry also has:
 
 # Usage and Idea for prompts
 
-Upload the maritime_films.json into your chatbot. 
+1. Download [maritime_films.json](maritime_films.json) and upload it to a chatbot that can run code on files. Turn on web search if it is available.
+2. Paste in the starter prompt below and send it.
+3. Check the number of films it reports (321 as of December 2026). If the number is wrong, the chatbot has not read the whole file.
+4. Ask your questions.
+
+## Starter prompt
+
+```text
+This file is a catalogue of maritime films in JSON. Use code to load and
+search the whole file; don't rely on excerpts. First tell me how many films
+it contains. Ignore `legacy_record` and `enrichment`.
+
+Start with the catalogue for every question. Many fields are incomplete, so
+also search `maritime_connections` and `reflection`. An empty field means
+"not recorded", not "no".
+
+Where the catalogue has gaps, fill them from your own knowledge or a web
+search. Mark each added fact with [added], and give a source if you looked it
+up. If you aren't sure of something, say so rather than guess. If outside
+information disagrees with the catalogue, show both.
+
+You may suggest films that aren't in the catalogue, but list them separately
+under "Not in the catalogue". Don't include them in any counts. The
+`reflection` field is the catalogue author's opinion, so attribute it to the
+author.
+```
+
+Facts marked [added] come from the chatbot, not the catalogue, so check anything important.
 
 ## Casual Queries
 
