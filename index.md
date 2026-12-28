@@ -16,7 +16,7 @@ This site contains the following document:
 
 1. Download [maritime_films.json](maritime_films.json) and upload it to a chatbot that can run code on files. Turn on web search if it is available.
 2. Paste in the starter prompt below and send it.
-3. Check the number of films it reports (320 as of December 2026). If the number is wrong, the chatbot has not read the whole file.
+3. Check the number of films it reports (317 as of December 2026). If the number is wrong, the chatbot has not read the whole file.
 4. Ask your questions.
 
 ### Starter prompt

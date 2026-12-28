@@ -84637,19 +84637,36 @@
       "Piracy"
     ],
     "maritime_topics": [],
-    "vessels": [],
+    "vessels": [
+      {
+        "name": "Black Swan",
+        "type": "ship",
+        "fictional": null,
+        "original_text": "ship the Black Swan"
+      },
+      {
+        "name": "Revenge",
+        "type": "ship",
+        "fictional": null,
+        "original_text": "Jamie Waring's ship"
+      }
+    ],
     "bodies_of_water": [
       "Caribbean"
     ],
     "ports_and_locations": [
-      "Caribbean",
-      "Jamaica"
+      "Jamaica",
+      "Port Royal",
+      "Maracaibo"
     ],
-    "maritime_occupations": [],
+    "maritime_occupations": [
+      "captain",
+      "pirate"
+    ],
     "based_on": {
-      "type": null,
-      "title": null,
-      "author": null
+      "type": "novel",
+      "title": "The Black Swan",
+      "author": "Rafael Sabatini"
     },
     "music": {
       "composers": [
@@ -84660,13 +84677,31 @@
     },
     "awards": [
       {
-        "organization": "Academy Award for Best Cinematography",
+        "organization": "Academy Awards",
         "ceremony": null,
         "year": 1943,
-        "category": null,
-        "recipient": null,
+        "category": "Best Cinematography (Color)",
+        "recipient": "Leon Shamroy",
         "result": "Won",
         "original_text": "Academy Award for Best Cinematography (Color), Leon Shamroy, 1943"
+      },
+      {
+        "organization": "Academy Awards",
+        "ceremony": null,
+        "year": 1943,
+        "category": "Best Music, Scoring of a Dramatic or Comedy Picture",
+        "recipient": "Alfred Newman",
+        "result": "Nominated",
+        "original_text": "Academy Award — Nominated: Best Music, Scoring of a Dramatic or Comedy Picture (Alfred Newman)"
+      },
+      {
+        "organization": "Academy Awards",
+        "ceremony": null,
+        "year": 1943,
+        "category": "Best Effects, Special Effects",
+        "recipient": "Fred Sersen, Roger Heman Sr. and George Leverett",
+        "result": "Nominated",
+        "original_text": "Academy Award — Nominated: Best Effects, Special Effects"
       }
     ],
     "watch_links": [
@@ -84676,11 +84711,19 @@
         "notes": null
       }
     ],
-    "maritime_connections": "Swashbuckling pirate adventure set in the Caribbean following Henry Morgan's appointment as Governor of Jamaica. Features tall ship battles, piracy on the high seas, and the attempt to drive buccaneers from the Caribbean.",
-    "reflection": null,
+    "maritime_connections": [
+      "Swashbuckling pirate adventure set in the Caribbean following Henry Morgan's appointment as Governor of Jamaica. Features tall ship battles, piracy on the high seas, and the attempt to drive buccaneers from the Caribbean.",
+      "Set in the Caribbean, 1674; centers on reformed pirates in the era of Sir Henry Morgan's governorship of Jamaica",
+      "The ship the Black Swan is the villain Captain Leech's vessel",
+      "Pirate raids, sea chases, and ship-to-ship combat are central to the action",
+      "Based on Rafael Sabatini's 1932 novel; produced with careful attention to period maritime atmosphere",
+      "Shot partly during the early WWII period; studio conserved film stock by limiting takes to aid the war effort"
+    ],
+    "reflection": "The peak of the Hollywood pirate swashbuckler in Technicolor. Leon Shamroy's cinematography rightfully won the Oscar — the reds and blues of Caribbean sea and sky are extraordinary for 1942. Alfred Newman's score is equally rousing. The moral architecture is cheerfully antique: Tyrone Power's pirate hero is introduced slapping Maureen O'Hara, who promptly bites his lip — their romance develops from there. The supporting cast is absurdly stacked: three Supporting Actor Oscar winners (Thomas Mitchell, George Sanders, Anthony Quinn) are in it simultaneously. Tonally closer to a theme park ride than Treasure Island, but a magnificent one.",
     "review_notes": [
-      "release_date: Could not safely convert original value 'November 1942 (US)' to a complete ISO date.",
-      "duplicate: Exact duplicate title-year combination; related IDs: the-black-swan-1942-2."
+      "Merged from duplicate records the-black-swan-1942 and the-black-swan-1942-2",
+      "Checked against Wikipedia: https://en.wikipedia.org/wiki/The_Black_Swan_(film)",
+      "Runtime differs by source: 87 minutes in the catalogue, 85 minutes on Wikipedia"
     ],
     "legacy_record": {
       "title": "The Black Swan",
@@ -126351,7 +126394,8 @@
       "English"
     ],
     "studios": [
-      "Gainsborough Pictures"
+      "Gainsborough Pictures",
+      "Gaumont British"
     ],
     "directors": [
       "Anthony Asquith"
@@ -126364,78 +126408,93 @@
     "cast": [
       {
         "actor": "John Mills",
-        "character": "Lt. Freddie Taylor",
-        "original_text": "John Mills as Lt. Freddie Taylor"
-      },
-      {
-        "actor": "Eric Portman",
-        "character": "Ernst Goder",
-        "original_text": "Eric Portman as Ernst Goder"
-      },
-      {
-        "actor": "Reginald Purdell",
-        "character": "CPO Mike Corrigan",
-        "original_text": "Reginald Purdell as CPO Mike Corrigan"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Niall MacGinnis"
+        "character": "Lieutenant Freddie Taylor",
+        "original_text": "John Mills as Lieutenant Freddie Taylor"
       },
       {
         "actor": "Louis Bradfield",
-        "character": "First Officer - Lt. Brace, R.N.R.",
-        "original_text": "Louis Bradfield as First Officer - Lt. Brace, R.N.R."
+        "character": "Lieutenant Brace",
+        "original_text": "Louis Bradfield as Lieutenant Brace"
       },
       {
         "actor": "Ronald Millar",
-        "character": "Third Officer - Lt. Johnson, RNVR",
-        "original_text": "Ronald Millar as Third Officer - Lt. Johnson, RNVR"
+        "character": "Lieutenant Ronnie Johnson",
+        "original_text": "Ronald Millar as Lieutenant Ronnie Johnson"
       },
       {
         "actor": "Jack Watling",
-        "character": "Navigating Officer - Lt. Gordon, R.N.",
-        "original_text": "Jack Watling as Navigating Officer - Lt. Gordon, R.N."
+        "character": "Lieutenant Gordon",
+        "original_text": "Jack Watling as Lieutenant Gordon"
+      },
+      {
+        "actor": "Reginald Purdell",
+        "character": "C/P.O. Dicky Dabbs",
+        "original_text": "Reginald Purdell as C/P.O. Dicky Dabbs"
       },
       {
         "actor": "Caven Watson",
-        "character": "Chief Engine Room Artificer - C",
-        "original_text": "Caven Watson as Chief Engine Room Artificer - C"
+        "character": "C/P.O. Jock Duncan",
+        "original_text": "Caven Watson as C/P.O. Jock Duncan"
       },
       {
         "actor": "Niall MacGinnis",
-        "character": "Torpedo Gunner's Mate - C",
-        "original_text": "Niall MacGinnis as Torpedo Gunner's Mate - C"
+        "character": "C/P.O. Mike Corrigan",
+        "original_text": "Niall MacGinnis as C/P.O. Mike Corrigan"
+      },
+      {
+        "actor": "Eric Portman",
+        "character": "L/S James Hobson",
+        "original_text": "Eric Portman as L/S James Hobson"
       },
       {
         "actor": "Leslie Weston",
-        "character": "Leading Torpedo Operator - L",
-        "original_text": "Leslie Weston as Leading Torpedo Operator - L"
+        "character": "L/S Tug Wilson",
+        "original_text": "Leslie Weston as L/S Tug Wilson"
       },
       {
         "actor": "Norman Williams",
-        "character": "Periscope Operator - 'Canada'",
-        "original_text": "Norman Williams as Periscope Operator - 'Canada'"
+        "character": "Canada",
+        "original_text": "Norman Williams as Canada"
       },
       {
         "actor": "Lionel Grose",
-        "character": "Torpedo Operator - 'Spud'",
-        "original_text": "Lionel Grose as Torpedo Operator - 'Spud'"
+        "character": "Spud",
+        "original_text": "Lionel Grose as Spud"
       },
       {
         "actor": "David Peel",
-        "character": "Helmsman - 'Oxford'",
-        "original_text": "David Peel as Helmsman - 'Oxford'"
+        "character": "Oxford",
+        "original_text": "David Peel as Oxford"
       },
       {
         "actor": "Philip Godfrey",
-        "character": "Steward - 'Flunkey'",
-        "original_text": "Philip Godfrey as Steward - 'Flunkey'"
+        "character": "Flunkey",
+        "original_text": "Philip Godfrey as Flunkey"
+      },
+      {
+        "actor": "Robb Wilton",
+        "character": "Pincher",
+        "original_text": "Robb Wilton as Pincher"
+      },
+      {
+        "actor": "Joan Hopkins",
+        "character": "Ethel Dabbs",
+        "original_text": "Joan Hopkins as Ethel Dabbs"
       },
       {
         "actor": "Walter Gotell",
         "character": "Luftwaffe Captain",
         "original_text": "Walter Gotell as Luftwaffe Captain"
+      },
+      {
+        "actor": "John Slater",
+        "character": "Charlie",
+        "original_text": "John Slater as Charlie"
+      },
+      {
+        "actor": "Philip Friend",
+        "character": "Captain Humphries",
+        "original_text": "Philip Friend as Captain Humphries"
       },
       {
         "actor": "Marie Ault",
@@ -126456,10 +126515,30 @@
       "Submarine operations"
     ],
     "maritime_topics": [],
-    "vessels": [],
-    "bodies_of_water": [],
-    "ports_and_locations": [],
-    "maritime_occupations": [],
+    "vessels": [
+      {
+        "name": "Sea Tiger",
+        "type": "submarine",
+        "fictional": null,
+        "original_text": "submarine Sea Tiger"
+      },
+      {
+        "name": "Brandenburg",
+        "type": "battleship",
+        "fictional": true,
+        "original_text": "German battleship Brandenburg"
+      }
+    ],
+    "bodies_of_water": [
+      "North Sea",
+      "Baltic Sea"
+    ],
+    "ports_and_locations": [
+      "Kiel Canal"
+    ],
+    "maritime_occupations": [
+      "submariner"
+    ],
     "based_on": {
       "type": null,
       "title": null,
@@ -126474,11 +126553,19 @@
     },
     "awards": [],
     "watch_links": [],
-    "maritime_connections": "British WWII submarine drama following two storylines: a submarine crew on a dangerous mission to sink a new German battleship in the Baltic, and the families they leave behind. Considered one of the most authentic British wartime submarine films.",
-    "reflection": null,
+    "maritime_connections": [
+      "British WWII submarine drama following two storylines: a submarine crew on a dangerous mission to sink a new German battleship in the Baltic, and the families they leave behind. Considered one of the most authentic British wartime submarine films.",
+      "Follows the crew of HMS submarine Sea Tiger on a mission to sink the German battleship Brandenburg",
+      "Depicts shore leave, submarine operations, torpedo attacks, and evasion of destroyers in the Baltic",
+      "The submarine runs out of fuel and must steal diesel from a Danish port while under pursuit",
+      "Captures both the technical and the domestic lives of submariners with unusual realism for its era",
+      "Described by critics as 'the British Das Boot of its day'"
+    ],
+    "reflection": "One of the finest British submarine films ever made, and arguably Anthony Asquith's best wartime work. John Mills is the skipper, but Eric Portman's tortured Yorkshire rating — bitter, focused, inwardly broken by his wife's departure — is the emotional center. The screenplay by J.B. Williams, Val Valentine, and Frank Launder unusually balances character depth with technical authenticity. The Baltic fuel-theft sequence is genuinely tense. The film avoids easy heroics; its submariners are human beings with families and problems who happen to also be doing extraordinary things. Available on Tubi.",
     "review_notes": [
-      "cast: Could not confidently separate actor and character in 'Niall MacGinnis'.",
-      "duplicate: Exact duplicate title-year combination; related IDs: we-dive-at-dawn-1943-2."
+      "Merged from duplicate records we-dive-at-dawn-1943 and we-dive-at-dawn-1943-2",
+      "Checked against Wikipedia: https://en.wikipedia.org/wiki/We_Dive_at_Dawn",
+      "Marie Ault's character is not known"
     ],
     "legacy_record": {
       "title": "We Dive at Dawn",
@@ -129871,7 +129958,7 @@
     "original_title": "Sons of the Sea",
     "year": 1939,
     "release_date": "1939-12-23",
-    "release_date_notes": null,
+    "release_date_notes": "December 23, 1939 per Wikipedia, which also gives a London premiere on March 11, 1940",
     "film_type": "Feature film",
     "runtime_minutes": 82,
     "countries": [
@@ -129881,8 +129968,7 @@
       "English"
     ],
     "studios": [
-      "British Consolidated",
-      "Grand National Pictures"
+      "British Consolidated"
     ],
     "directors": [
       "Maurice Elvey"
@@ -129895,26 +129981,6 @@
       "George Barraud"
     ],
     "cast": [
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Leslie Banks"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Kay Walsh"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Mackenzie Ward"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Cecil Parker"
-      },
       {
         "actor": "Leslie Banks",
         "character": "Captain Hyde",
@@ -129990,11 +130056,15 @@
       "World War II"
     ],
     "historical_figures": [],
-    "maritime_categories": [],
+    "maritime_categories": [
+      "Naval warfare"
+    ],
     "maritime_topics": [],
     "vessels": [],
     "bodies_of_water": [],
-    "ports_and_locations": [],
+    "ports_and_locations": [
+      "Dartmouth"
+    ],
     "maritime_occupations": [
       "naval officer",
       "captain"
@@ -130007,7 +130077,9 @@
     "music": {
       "composers": [],
       "songs_or_themes": [],
-      "notes": []
+      "notes": [
+        "No separately credited score identified; sound recording by Leo Wilkins"
+      ]
     },
     "awards": [],
     "watch_links": [
@@ -130021,16 +130093,16 @@
       "Set at Britannia Royal Naval College, Dartmouth",
       "Espionage plot centered on stolen naval secrets ('secret enemy minefields')",
       "Captain of the college and his son, a naval cadet, are central characters",
-      "Shot partially on location at the Royal Naval College"
+      "Shot partially on location at the Royal Naval College",
+      "Set almost entirely within and around the Britannia Royal Naval College at Dartmouth, the film uses the Royal Navy's officer training institution as the stage for a 1939 spy thriller involving German sabotage, murder, and stolen naval intelligence about minefields. The plot turns on the hierarchies, access points, and procedural routines of a working naval college. Of notable technical distinction: this is the only feature film ever shot entirely in Dufaycolor, a British color process that was a short-lived rival to Technicolor, making it a unique document of late-1930s British color cinematography as well as naval institution life on the eve of WWII."
     ],
-    "reflection": "A now-obscure British spy thriller notable primarily as a technical curiosity: it was shot entirely in Dufaycolor, a British color process used on no other feature film. The maritime setting is largely incidental to a WWII-eve espionage plot — the Nazis are never named as such — and the film ends with a close-up of the king and a text card exhorting duty. Of historical interest as a window into the anxious summer of 1939 at Britain's principal naval officer training college. Trivia worth noting: the cast includes an Ian Fleming in a bit part as a naval intelligence officer — not the Ian Fleming, but a coincidence the databases have puzzled over.",
+    "reflection": [
+      "A now-obscure British spy thriller notable primarily as a technical curiosity: it was shot entirely in Dufaycolor, a British color process used on no other feature film. The maritime setting is largely incidental to a WWII-eve espionage plot — the Nazis are never named as such — and the film ends with a close-up of the king and a text card exhorting duty. Of historical interest as a window into the anxious summer of 1939 at Britain's principal naval officer training college. Trivia worth noting: the cast includes an Ian Fleming in a bit part as a naval intelligence officer — not the Ian Fleming, but a coincidence the databases have puzzled over.",
+      "The 1939 film's cast includes an actor named Ian Fleming — this is not the James Bond author but a British character actor who appeared in a Naval Intelligence Officer role; the coincidence is striking given Fleming's own wartime Naval Intelligence career."
+    ],
     "review_notes": [
-      "maritime_connections: Original field is an array; preserved exactly rather than coercing protected text.",
-      "cast: Could not confidently separate actor and character in 'Leslie Banks'.",
-      "cast: Could not confidently separate actor and character in 'Kay Walsh'.",
-      "cast: Could not confidently separate actor and character in 'Mackenzie Ward'.",
-      "cast: Could not confidently separate actor and character in 'Cecil Parker'.",
-      "duplicate: Exact duplicate title-year combination; related IDs: sons-of-the-sea-1939-2."
+      "Merged from duplicate records sons-of-the-sea-1939 and sons-of-the-sea-1939-2",
+      "Checked against Wikipedia: https://en.wikipedia.org/wiki/Sons_of_the_Sea_(1939_film)"
     ],
     "legacy_record": {
       "title": "Sons of the Sea",
@@ -131366,959 +131438,6 @@
       "review_notes": [
         "One or more source values conflict with existing catalogue data."
       ]
-    }
-  },
-  {
-    "id": "the-black-swan-1942-2",
-    "title": "The Black Swan",
-    "original_title": "The Black Swan",
-    "year": 1942,
-    "release_date": "1942-12-04",
-    "release_date_notes": null,
-    "film_type": "Feature film",
-    "runtime_minutes": 87,
-    "countries": [
-      "United States of America"
-    ],
-    "languages": [
-      "Spanish",
-      "English"
-    ],
-    "studios": [
-      "Twentieth Century-Fox",
-      "20th Century Fox"
-    ],
-    "directors": [
-      "Henry King"
-    ],
-    "writers": [
-      "Ben Hecht",
-      "Seton I. Miller",
-      "Rafael Sabatini"
-    ],
-    "cast": [
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Tyrone Power"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Maureen O'Hara"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Laird Cregar"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Thomas Mitchell"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "George Sanders"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Anthony Quinn"
-      },
-      {
-        "actor": "Tyrone Power",
-        "character": "Jamie Waring",
-        "original_text": "Tyrone Power as Jamie Waring"
-      },
-      {
-        "actor": "Maureen O'Hara",
-        "character": "Lady Margaret Denby",
-        "original_text": "Maureen O'Hara as Lady Margaret Denby"
-      },
-      {
-        "actor": "Laird Cregar",
-        "character": "Capt. Henry Morgan",
-        "original_text": "Laird Cregar as Capt. Henry Morgan"
-      },
-      {
-        "actor": "Thomas Mitchell",
-        "character": "Tommy Blue",
-        "original_text": "Thomas Mitchell as Tommy Blue"
-      },
-      {
-        "actor": "George Sanders",
-        "character": "Capt. Billy Leech",
-        "original_text": "George Sanders as Capt. Billy Leech"
-      },
-      {
-        "actor": "Anthony Quinn",
-        "character": "Wogan",
-        "original_text": "Anthony Quinn as Wogan"
-      },
-      {
-        "actor": "George Zucco",
-        "character": "Lord Denby",
-        "original_text": "George Zucco as Lord Denby"
-      },
-      {
-        "actor": "Edward Ashley",
-        "character": "Roger Ingram",
-        "original_text": "Edward Ashley as Roger Ingram"
-      },
-      {
-        "actor": "Bonnie Bannon",
-        "character": "Lady in Waiting in the Courtroom",
-        "original_text": "Bonnie Bannon as Lady in Waiting in the Courtroom"
-      },
-      {
-        "actor": "Fortunio Bonanova",
-        "character": "Don Miguel",
-        "original_text": "Fortunio Bonanova as Don Miguel"
-      },
-      {
-        "actor": "John Burton",
-        "character": "Captain Blaine (uncredited)",
-        "original_text": "John Burton as Captain Blaine (uncredited)"
-      },
-      {
-        "actor": "Rita Christiani",
-        "character": "Dancer (uncredited)",
-        "original_text": "Rita Christiani as Dancer (uncredited)"
-      },
-      {
-        "actor": "Helene Costello",
-        "character": "Woman (uncredited)",
-        "original_text": "Helene Costello as Woman (uncredited)"
-      },
-      {
-        "actor": "Bryn Davis",
-        "character": "Woman (uncredited)",
-        "original_text": "Bryn Davis as Woman (uncredited)"
-      },
-      {
-        "actor": "William Edmunds",
-        "character": "Town Crier (uncredited)",
-        "original_text": "William Edmunds as Town Crier (uncredited)"
-      }
-    ],
-    "genres": [
-      "Comedy",
-      "Adventure",
-      "Drama",
-      "Romance"
-    ],
-    "historical_periods": [
-      "World War II"
-    ],
-    "historical_figures": [],
-    "maritime_categories": [
-      "Piracy"
-    ],
-    "maritime_topics": [],
-    "vessels": [
-      {
-        "name": "Black Swan",
-        "type": "ship",
-        "fictional": null,
-        "original_text": "ship the Black Swan"
-      },
-      {
-        "name": "Pirate",
-        "type": "vessel",
-        "fictional": null,
-        "original_text": "vessel Pirate"
-      }
-    ],
-    "bodies_of_water": [
-      "Caribbean Sea",
-      "Caribbean"
-    ],
-    "ports_and_locations": [
-      "Caribbean",
-      "Jamaica"
-    ],
-    "maritime_occupations": [
-      "captain"
-    ],
-    "based_on": {
-      "type": "novel",
-      "title": null,
-      "author": "Rafael Sabatini"
-    },
-    "music": {
-      "composers": [],
-      "songs_or_themes": [],
-      "notes": [
-        "Alfred Newman"
-      ]
-    },
-    "awards": [
-      {
-        "organization": "Academy Award — WON",
-        "ceremony": null,
-        "year": null,
-        "category": "Best Cinematography, Color (Leon Shamroy)",
-        "recipient": "WON: Best Cinematography, Color",
-        "result": "Won",
-        "original_text": "Academy Award — WON: Best Cinematography, Color (Leon Shamroy)"
-      },
-      {
-        "organization": "Academy Award — Nominated",
-        "ceremony": null,
-        "year": null,
-        "category": "Best Music, Scoring of a Dramatic or Comedy Picture (Alfred Newman)",
-        "recipient": "Nominated: Best Music, Scoring of a Dramatic or Comedy Picture",
-        "result": "Won",
-        "original_text": "Academy Award — Nominated: Best Music, Scoring of a Dramatic or Comedy Picture (Alfred Newman)"
-      },
-      {
-        "organization": "Academy Award — Nominated",
-        "ceremony": null,
-        "year": null,
-        "category": "Best Effects, Special Effects",
-        "recipient": "Nominated: Best Effects, Special Effects",
-        "result": "Won",
-        "original_text": "Academy Award — Nominated: Best Effects, Special Effects"
-      }
-    ],
-    "watch_links": [],
-    "maritime_connections": [
-      "Set in the Caribbean, 1674; centers on reformed pirates in the era of Sir Henry Morgan's governorship of Jamaica",
-      "The ship the Black Swan is the villain Captain Leech's vessel",
-      "Pirate raids, sea chases, and ship-to-ship combat are central to the action",
-      "Based on Rafael Sabatini's 1932 novel; produced with careful attention to period maritime atmosphere",
-      "Shot partly during the early WWII period; studio conserved film stock by limiting takes to aid the war effort"
-    ],
-    "reflection": "The peak of the Hollywood pirate swashbuckler in Technicolor. Leon Shamroy's cinematography rightfully won the Oscar — the reds and blues of Caribbean sea and sky are extraordinary for 1942. Alfred Newman's score is equally rousing. The moral architecture is cheerfully antique: Tyrone Power's pirate hero is introduced slapping Maureen O'Hara, who promptly bites his lip — their romance develops from there. The supporting cast is absurdly stacked: three future Supporting Actor Oscar winners (Thomas Mitchell, George Sanders, Anthony Quinn) are in it simultaneously. Tonally closer to a theme park ride than Treasure Island, but a magnificent one.",
-    "review_notes": [
-      "duplicate: Duplicate generated ID base 'the-black-swan-1942'; stable suffix 2 added.",
-      "maritime_connections: Original field is an array; preserved exactly rather than coercing protected text.",
-      "cast: Could not confidently separate actor and character in 'Tyrone Power'.",
-      "cast: Could not confidently separate actor and character in \"Maureen O'Hara\".",
-      "cast: Could not confidently separate actor and character in 'Laird Cregar'.",
-      "cast: Could not confidently separate actor and character in 'Thomas Mitchell'.",
-      "cast: Could not confidently separate actor and character in 'George Sanders'.",
-      "cast: Could not confidently separate actor and character in 'Anthony Quinn'.",
-      "music: Original music field was not an array.",
-      "duplicate: Exact duplicate title-year combination; related IDs: the-black-swan-1942."
-    ],
-    "legacy_record": {
-      "title": "The Black Swan",
-      "year": 1942,
-      "watch_link": null,
-      "release_date": "December 4, 1942",
-      "studio": "Twentieth Century-Fox",
-      "director": "Henry King",
-      "lead_actors": [
-        "Tyrone Power",
-        "Maureen O'Hara",
-        "Laird Cregar",
-        "Thomas Mitchell",
-        "George Sanders",
-        "Anthony Quinn"
-      ],
-      "awards": [
-        "Academy Award — WON: Best Cinematography, Color (Leon Shamroy)",
-        "Academy Award — Nominated: Best Music, Scoring of a Dramatic or Comedy Picture (Alfred Newman)",
-        "Academy Award — Nominated: Best Effects, Special Effects"
-      ],
-      "music": "Alfred Newman",
-      "maritime_connections": [
-        "Set in the Caribbean, 1674; centers on reformed pirates in the era of Sir Henry Morgan's governorship of Jamaica",
-        "The ship the Black Swan is the villain Captain Leech's vessel",
-        "Pirate raids, sea chases, and ship-to-ship combat are central to the action",
-        "Based on Rafael Sabatini's 1932 novel; produced with careful attention to period maritime atmosphere",
-        "Shot partly during the early WWII period; studio conserved film stock by limiting takes to aid the war effort"
-      ],
-      "reflection": "The peak of the Hollywood pirate swashbuckler in Technicolor. Leon Shamroy's cinematography rightfully won the Oscar — the reds and blues of Caribbean sea and sky are extraordinary for 1942. Alfred Newman's score is equally rousing. The moral architecture is cheerfully antique: Tyrone Power's pirate hero is introduced slapping Maureen O'Hara, who promptly bites his lip — their romance develops from there. The supporting cast is absurdly stacked: three future Supporting Actor Oscar winners (Thomas Mitchell, George Sanders, Anthony Quinn) are in it simultaneously. Tonally closer to a theme park ride than Treasure Island, but a magnificent one."
-    },
-    "enrichment": {
-      "status": "Enriched",
-      "processed_at": "2026-07-23T15:21:47Z",
-      "match": {
-        "imdb_id": "tt0034522",
-        "tmdb_id": 29882,
-        "tmdb_media_type": "movie",
-        "confidence": "High",
-        "confidence_score": 100,
-        "method": "Exact title/year confirmed by director",
-        "candidate_count": 1
-      },
-      "sources": [
-        {
-          "source": "IMDb datasets",
-          "source_record_id": "tt0034522",
-          "url": "https://www.imdb.com/title/tt0034522/",
-          "retrieved_at": "2026-07-23T15:21:47Z"
-        },
-        {
-          "source": "TMDB",
-          "source_record_id": "29882",
-          "url": "https://www.themoviedb.org/movie/29882",
-          "retrieved_at": "2026-07-23T15:21:47Z"
-        }
-      ],
-      "field_provenance": {
-        "runtime_minutes": {
-          "value": 87,
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High",
-          "evidence": null
-        },
-        "film_type": {
-          "value": "Feature film",
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High",
-          "evidence": null
-        },
-        "writers": {
-          "value": [
-            "Ben Hecht",
-            "Seton I. Miller",
-            "Rafael Sabatini"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "genres": {
-          "value": [
-            "Comedy",
-            "Adventure",
-            "Drama",
-            "Romance"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "cast": {
-          "value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Tyrone Power"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Maureen O'Hara"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Laird Cregar"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Thomas Mitchell"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "George Sanders"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Anthony Quinn"
-            },
-            {
-              "actor": "Tyrone Power",
-              "character": "Jamie Waring",
-              "original_text": "Tyrone Power as Jamie Waring"
-            },
-            {
-              "actor": "Maureen O'Hara",
-              "character": "Lady Margaret Denby",
-              "original_text": "Maureen O'Hara as Lady Margaret Denby"
-            },
-            {
-              "actor": "Laird Cregar",
-              "character": "Capt. Henry Morgan",
-              "original_text": "Laird Cregar as Capt. Henry Morgan"
-            },
-            {
-              "actor": "Thomas Mitchell",
-              "character": "Tommy Blue",
-              "original_text": "Thomas Mitchell as Tommy Blue"
-            },
-            {
-              "actor": "George Sanders",
-              "character": "Capt. Billy Leech",
-              "original_text": "George Sanders as Capt. Billy Leech"
-            },
-            {
-              "actor": "Anthony Quinn",
-              "character": "Wogan",
-              "original_text": "Anthony Quinn as Wogan"
-            },
-            {
-              "actor": "George Zucco",
-              "character": "Lord Denby",
-              "original_text": "George Zucco as Lord Denby"
-            },
-            {
-              "actor": "Edward Ashley",
-              "character": "Roger Ingram",
-              "original_text": "Edward Ashley as Roger Ingram"
-            },
-            {
-              "actor": "Bonnie Bannon",
-              "character": "Lady in Waiting in the Courtroom",
-              "original_text": "Bonnie Bannon as Lady in Waiting in the Courtroom"
-            },
-            {
-              "actor": "Fortunio Bonanova",
-              "character": "Don Miguel",
-              "original_text": "Fortunio Bonanova as Don Miguel"
-            },
-            {
-              "actor": "John Burton",
-              "character": "Captain Blaine (uncredited)",
-              "original_text": "John Burton as Captain Blaine (uncredited)"
-            },
-            {
-              "actor": "Rita Christiani",
-              "character": "Dancer (uncredited)",
-              "original_text": "Rita Christiani as Dancer (uncredited)"
-            },
-            {
-              "actor": "Helene Costello",
-              "character": "Woman (uncredited)",
-              "original_text": "Helene Costello as Woman (uncredited)"
-            },
-            {
-              "actor": "Bryn Davis",
-              "character": "Woman (uncredited)",
-              "original_text": "Bryn Davis as Woman (uncredited)"
-            },
-            {
-              "actor": "William Edmunds",
-              "character": "Town Crier (uncredited)",
-              "original_text": "William Edmunds as Town Crier (uncredited)"
-            }
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "original_title": {
-          "value": "The Black Swan",
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High",
-          "evidence": null
-        },
-        "countries": {
-          "value": [
-            "United States of America"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "languages": {
-          "value": [
-            "Spanish",
-            "English"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "studios": {
-          "value": [
-            "Twentieth Century-Fox",
-            "20th Century Fox"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        }
-      },
-      "changes": [
-        {
-          "field": "runtime_minutes",
-          "action": "Filled empty field",
-          "previous_value": null,
-          "new_value": 87,
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "film_type",
-          "action": "Filled empty field",
-          "previous_value": null,
-          "new_value": "Feature film",
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "writers",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "Ben Hecht",
-            "Seton I. Miller",
-            "Rafael Sabatini"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "genres",
-          "action": "Added array values",
-          "previous_value": [
-            "Comedy"
-          ],
-          "new_value": [
-            "Comedy",
-            "Adventure",
-            "Drama"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "cast",
-          "action": "Added array values",
-          "previous_value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Tyrone Power"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Maureen O'Hara"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Laird Cregar"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Thomas Mitchell"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "George Sanders"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Anthony Quinn"
-            }
-          ],
-          "new_value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Tyrone Power"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Maureen O'Hara"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Laird Cregar"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Thomas Mitchell"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "George Sanders"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Anthony Quinn"
-            },
-            {
-              "actor": "Tyrone Power",
-              "character": "Jamie Waring",
-              "original_text": "Tyrone Power as Jamie Waring"
-            },
-            {
-              "actor": "Maureen O'Hara",
-              "character": "Lady Margaret Denby",
-              "original_text": "Maureen O'Hara as Lady Margaret Denby"
-            },
-            {
-              "actor": "Laird Cregar",
-              "character": "Capt. Henry Morgan",
-              "original_text": "Laird Cregar as Capt. Henry Morgan"
-            },
-            {
-              "actor": "Thomas Mitchell",
-              "character": "Tommy Blue",
-              "original_text": "Thomas Mitchell as Tommy Blue"
-            },
-            {
-              "actor": "George Sanders",
-              "character": "Capt. Billy Leech",
-              "original_text": "George Sanders as Capt. Billy Leech"
-            },
-            {
-              "actor": "Anthony Quinn",
-              "character": "Wogan",
-              "original_text": "Anthony Quinn as Wogan"
-            },
-            {
-              "actor": "George Zucco",
-              "character": "Lord Denby",
-              "original_text": "George Zucco as Lord Denby"
-            },
-            {
-              "actor": "Edward Ashley",
-              "character": "Roger Ingram",
-              "original_text": "Edward Ashley as Roger Ingram"
-            },
-            {
-              "actor": "Bonnie Bannon",
-              "character": "Lady in Waiting in the Courtroom",
-              "original_text": "Bonnie Bannon as Lady in Waiting in the Courtroom"
-            },
-            {
-              "actor": "Fortunio Bonanova",
-              "character": "Don Miguel",
-              "original_text": "Fortunio Bonanova as Don Miguel"
-            }
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "original_title",
-          "action": "Filled empty field",
-          "previous_value": null,
-          "new_value": "The Black Swan",
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "countries",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "United States of America"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "languages",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "Spanish",
-            "English"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "studios",
-          "action": "Added array values",
-          "previous_value": [
-            "Twentieth Century-Fox"
-          ],
-          "new_value": [
-            "Twentieth Century-Fox",
-            "20th Century Fox"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "genres",
-          "action": "Added array values",
-          "previous_value": [
-            "Comedy",
-            "Adventure",
-            "Drama"
-          ],
-          "new_value": [
-            "Comedy",
-            "Adventure",
-            "Drama",
-            "Romance"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "cast",
-          "action": "Added array values",
-          "previous_value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Tyrone Power"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Maureen O'Hara"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Laird Cregar"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Thomas Mitchell"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "George Sanders"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Anthony Quinn"
-            },
-            {
-              "actor": "Tyrone Power",
-              "character": "Jamie Waring",
-              "original_text": "Tyrone Power as Jamie Waring"
-            },
-            {
-              "actor": "Maureen O'Hara",
-              "character": "Lady Margaret Denby",
-              "original_text": "Maureen O'Hara as Lady Margaret Denby"
-            },
-            {
-              "actor": "Laird Cregar",
-              "character": "Capt. Henry Morgan",
-              "original_text": "Laird Cregar as Capt. Henry Morgan"
-            },
-            {
-              "actor": "Thomas Mitchell",
-              "character": "Tommy Blue",
-              "original_text": "Thomas Mitchell as Tommy Blue"
-            },
-            {
-              "actor": "George Sanders",
-              "character": "Capt. Billy Leech",
-              "original_text": "George Sanders as Capt. Billy Leech"
-            },
-            {
-              "actor": "Anthony Quinn",
-              "character": "Wogan",
-              "original_text": "Anthony Quinn as Wogan"
-            },
-            {
-              "actor": "George Zucco",
-              "character": "Lord Denby",
-              "original_text": "George Zucco as Lord Denby"
-            },
-            {
-              "actor": "Edward Ashley",
-              "character": "Roger Ingram",
-              "original_text": "Edward Ashley as Roger Ingram"
-            },
-            {
-              "actor": "Bonnie Bannon",
-              "character": "Lady in Waiting in the Courtroom",
-              "original_text": "Bonnie Bannon as Lady in Waiting in the Courtroom"
-            },
-            {
-              "actor": "Fortunio Bonanova",
-              "character": "Don Miguel",
-              "original_text": "Fortunio Bonanova as Don Miguel"
-            }
-          ],
-          "new_value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Tyrone Power"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Maureen O'Hara"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Laird Cregar"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Thomas Mitchell"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "George Sanders"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Anthony Quinn"
-            },
-            {
-              "actor": "Tyrone Power",
-              "character": "Jamie Waring",
-              "original_text": "Tyrone Power as Jamie Waring"
-            },
-            {
-              "actor": "Maureen O'Hara",
-              "character": "Lady Margaret Denby",
-              "original_text": "Maureen O'Hara as Lady Margaret Denby"
-            },
-            {
-              "actor": "Laird Cregar",
-              "character": "Capt. Henry Morgan",
-              "original_text": "Laird Cregar as Capt. Henry Morgan"
-            },
-            {
-              "actor": "Thomas Mitchell",
-              "character": "Tommy Blue",
-              "original_text": "Thomas Mitchell as Tommy Blue"
-            },
-            {
-              "actor": "George Sanders",
-              "character": "Capt. Billy Leech",
-              "original_text": "George Sanders as Capt. Billy Leech"
-            },
-            {
-              "actor": "Anthony Quinn",
-              "character": "Wogan",
-              "original_text": "Anthony Quinn as Wogan"
-            },
-            {
-              "actor": "George Zucco",
-              "character": "Lord Denby",
-              "original_text": "George Zucco as Lord Denby"
-            },
-            {
-              "actor": "Edward Ashley",
-              "character": "Roger Ingram",
-              "original_text": "Edward Ashley as Roger Ingram"
-            },
-            {
-              "actor": "Bonnie Bannon",
-              "character": "Lady in Waiting in the Courtroom",
-              "original_text": "Bonnie Bannon as Lady in Waiting in the Courtroom"
-            },
-            {
-              "actor": "Fortunio Bonanova",
-              "character": "Don Miguel",
-              "original_text": "Fortunio Bonanova as Don Miguel"
-            },
-            {
-              "actor": "John Burton",
-              "character": "Captain Blaine (uncredited)",
-              "original_text": "John Burton as Captain Blaine (uncredited)"
-            },
-            {
-              "actor": "Rita Christiani",
-              "character": "Dancer (uncredited)",
-              "original_text": "Rita Christiani as Dancer (uncredited)"
-            },
-            {
-              "actor": "Helene Costello",
-              "character": "Woman (uncredited)",
-              "original_text": "Helene Costello as Woman (uncredited)"
-            },
-            {
-              "actor": "Bryn Davis",
-              "character": "Woman (uncredited)",
-              "original_text": "Bryn Davis as Woman (uncredited)"
-            },
-            {
-              "actor": "William Edmunds",
-              "character": "Town Crier (uncredited)",
-              "original_text": "William Edmunds as Town Crier (uncredited)"
-            }
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0034522/",
-            "https://www.themoviedb.org/movie/29882"
-          ],
-          "confidence": "High"
-        }
-      ],
-      "conflicts": [],
-      "review_notes": []
     }
   },
   {
@@ -134784,733 +133903,6 @@
       "review_notes": [
         "One or more source values conflict with existing catalogue data."
       ]
-    }
-  },
-  {
-    "id": "we-dive-at-dawn-1943-2",
-    "title": "We Dive at Dawn",
-    "original_title": "We Dive at Dawn",
-    "year": 1943,
-    "release_date": "1943-04-15",
-    "release_date_notes": null,
-    "film_type": "Feature film",
-    "runtime_minutes": 98,
-    "countries": [
-      "United Kingdom"
-    ],
-    "languages": [
-      "German",
-      "English"
-    ],
-    "studios": [
-      "Gainsborough Pictures",
-      "Gaumont British"
-    ],
-    "directors": [
-      "Anthony Asquith"
-    ],
-    "writers": [
-      "J.B. Williams",
-      "Val Valentine",
-      "Frank Launder"
-    ],
-    "cast": [
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "John Mills"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Eric Portman"
-      },
-      {
-        "actor": "John Mills",
-        "character": "Captain - Lt. Taylor, R.N.",
-        "original_text": "John Mills as Captain - Lt. Taylor, R.N."
-      },
-      {
-        "actor": "Louis Bradfield",
-        "character": "First Officer - Lt. Brace, R.N.R.",
-        "original_text": "Louis Bradfield as First Officer - Lt. Brace, R.N.R."
-      },
-      {
-        "actor": "Ronald Millar",
-        "character": "Third Officer - Lt. Johnson, RNVR",
-        "original_text": "Ronald Millar as Third Officer - Lt. Johnson, RNVR"
-      },
-      {
-        "actor": "Jack Watling",
-        "character": "Navigating Officer - Lt. Gordon, R.N.",
-        "original_text": "Jack Watling as Navigating Officer - Lt. Gordon, R.N."
-      },
-      {
-        "actor": "Reginald Purdell",
-        "character": "Coxwain - C",
-        "original_text": "Reginald Purdell as Coxwain - C"
-      },
-      {
-        "actor": "Caven Watson",
-        "character": "Chief Engine Room Artificer - C",
-        "original_text": "Caven Watson as Chief Engine Room Artificer - C"
-      },
-      {
-        "actor": "Niall MacGinnis",
-        "character": "Torpedo Gunner's Mate - C",
-        "original_text": "Niall MacGinnis as Torpedo Gunner's Mate - C"
-      },
-      {
-        "actor": "Eric Portman",
-        "character": "On Hydrophones - L",
-        "original_text": "Eric Portman as On Hydrophones - L"
-      },
-      {
-        "actor": "Leslie Weston",
-        "character": "Leading Torpedo Operator - L",
-        "original_text": "Leslie Weston as Leading Torpedo Operator - L"
-      },
-      {
-        "actor": "Norman Williams",
-        "character": "Periscope Operator - 'Canada'",
-        "original_text": "Norman Williams as Periscope Operator - 'Canada'"
-      },
-      {
-        "actor": "Lionel Grose",
-        "character": "Torpedo Operator - 'Spud'",
-        "original_text": "Lionel Grose as Torpedo Operator - 'Spud'"
-      },
-      {
-        "actor": "David Peel",
-        "character": "Helmsman - 'Oxford'",
-        "original_text": "David Peel as Helmsman - 'Oxford'"
-      },
-      {
-        "actor": "Philip Godfrey",
-        "character": "Steward - 'Flunkey'",
-        "original_text": "Philip Godfrey as Steward - 'Flunkey'"
-      },
-      {
-        "actor": "Walter Gotell",
-        "character": "Luftwaffe Captain",
-        "original_text": "Walter Gotell as Luftwaffe Captain"
-      },
-      {
-        "actor": "Marie Ault",
-        "character": null,
-        "original_text": "Marie Ault"
-      }
-    ],
-    "genres": [
-      "Action",
-      "Drama",
-      "War"
-    ],
-    "historical_periods": [],
-    "historical_figures": [],
-    "maritime_categories": [
-      "Submarine operations"
-    ],
-    "maritime_topics": [],
-    "vessels": [
-      {
-        "name": "Sea Tiger",
-        "type": "submarine",
-        "fictional": null,
-        "original_text": "submarine Sea Tiger"
-      }
-    ],
-    "bodies_of_water": [],
-    "ports_and_locations": [],
-    "maritime_occupations": [
-      "submariner"
-    ],
-    "based_on": {
-      "type": null,
-      "title": null,
-      "author": null
-    },
-    "music": {
-      "composers": [],
-      "songs_or_themes": [],
-      "notes": [
-        "Louis Levy"
-      ]
-    },
-    "awards": [],
-    "watch_links": [],
-    "maritime_connections": [
-      "Follows the crew of HMS submarine Sea Tiger on a mission to sink the German battleship Brandenburg",
-      "Depicts shore leave, submarine operations, torpedo attacks, and evasion of destroyers in the Baltic",
-      "The submarine runs out of fuel and must steal diesel from a Danish port while under pursuit",
-      "Captures both the technical and the domestic lives of submariners with unusual realism for its era",
-      "Described by critics as 'the British Das Boot of its day'"
-    ],
-    "reflection": "One of the finest British submarine films ever made, and arguably Anthony Asquith's best wartime work. John Mills is the skipper, but Eric Portman's tortured Yorkshire rating — bitter, focused, inwardly broken by his wife's departure — is the emotional center. The screenplay by J.B. Williams, Val Valentine, and Frank Launder unusually balances character depth with technical authenticity. The Baltic fuel-theft sequence is genuinely tense. The film avoids easy heroics; its submariners are human beings with families and problems who happen to also be doing extraordinary things. Available on Tubi.",
-    "review_notes": [
-      "duplicate: Duplicate generated ID base 'we-dive-at-dawn-1943'; stable suffix 2 added.",
-      "maritime_connections: Original field is an array; preserved exactly rather than coercing protected text.",
-      "cast: Could not confidently separate actor and character in 'John Mills'.",
-      "cast: Could not confidently separate actor and character in 'Eric Portman'.",
-      "music: Original music field was not an array.",
-      "duplicate: Exact duplicate title-year combination; related IDs: we-dive-at-dawn-1943."
-    ],
-    "legacy_record": {
-      "title": "We Dive at Dawn",
-      "year": 1943,
-      "watch_link": null,
-      "release_date": "April 15, 1943",
-      "studio": "Gainsborough Pictures / Gaumont British",
-      "director": "Anthony Asquith",
-      "lead_actors": [
-        "John Mills",
-        "Eric Portman"
-      ],
-      "awards": null,
-      "music": "Louis Levy",
-      "maritime_connections": [
-        "Follows the crew of HMS submarine Sea Tiger on a mission to sink the German battleship Brandenburg",
-        "Depicts shore leave, submarine operations, torpedo attacks, and evasion of destroyers in the Baltic",
-        "The submarine runs out of fuel and must steal diesel from a Danish port while under pursuit",
-        "Captures both the technical and the domestic lives of submariners with unusual realism for its era",
-        "Described by critics as 'the British Das Boot of its day'"
-      ],
-      "reflection": "One of the finest British submarine films ever made, and arguably Anthony Asquith's best wartime work. John Mills is the skipper, but Eric Portman's tortured Yorkshire rating — bitter, focused, inwardly broken by his wife's departure — is the emotional center. The screenplay by J.B. Williams, Val Valentine, and Frank Launder unusually balances character depth with technical authenticity. The Baltic fuel-theft sequence is genuinely tense. The film avoids easy heroics; its submariners are human beings with families and problems who happen to also be doing extraordinary things. Available on Tubi."
-    },
-    "enrichment": {
-      "status": "Enriched",
-      "processed_at": "2026-07-23T15:21:47Z",
-      "match": {
-        "imdb_id": "tt0036516",
-        "tmdb_id": 43519,
-        "tmdb_media_type": "movie",
-        "confidence": "High",
-        "confidence_score": 100,
-        "method": "Exact title/year confirmed by director",
-        "candidate_count": 1
-      },
-      "sources": [
-        {
-          "source": "IMDb datasets",
-          "source_record_id": "tt0036516",
-          "url": "https://www.imdb.com/title/tt0036516/",
-          "retrieved_at": "2026-07-23T15:21:47Z"
-        },
-        {
-          "source": "TMDB",
-          "source_record_id": "43519",
-          "url": "https://www.themoviedb.org/movie/43519",
-          "retrieved_at": "2026-07-23T15:21:47Z"
-        }
-      ],
-      "field_provenance": {
-        "runtime_minutes": {
-          "value": 98,
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High",
-          "evidence": null
-        },
-        "film_type": {
-          "value": "Feature film",
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High",
-          "evidence": null
-        },
-        "writers": {
-          "value": [
-            "J.B. Williams",
-            "Val Valentine",
-            "Frank Launder"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "genres": {
-          "value": [
-            "Action",
-            "Drama",
-            "War"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "cast": {
-          "value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "John Mills"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Eric Portman"
-            },
-            {
-              "actor": "John Mills",
-              "character": "Captain - Lt. Taylor, R.N.",
-              "original_text": "John Mills as Captain - Lt. Taylor, R.N."
-            },
-            {
-              "actor": "Louis Bradfield",
-              "character": "First Officer - Lt. Brace, R.N.R.",
-              "original_text": "Louis Bradfield as First Officer - Lt. Brace, R.N.R."
-            },
-            {
-              "actor": "Ronald Millar",
-              "character": "Third Officer - Lt. Johnson, RNVR",
-              "original_text": "Ronald Millar as Third Officer - Lt. Johnson, RNVR"
-            },
-            {
-              "actor": "Jack Watling",
-              "character": "Navigating Officer - Lt. Gordon, R.N.",
-              "original_text": "Jack Watling as Navigating Officer - Lt. Gordon, R.N."
-            },
-            {
-              "actor": "Reginald Purdell",
-              "character": "Coxwain - C",
-              "original_text": "Reginald Purdell as Coxwain - C"
-            },
-            {
-              "actor": "Caven Watson",
-              "character": "Chief Engine Room Artificer - C",
-              "original_text": "Caven Watson as Chief Engine Room Artificer - C"
-            },
-            {
-              "actor": "Niall MacGinnis",
-              "character": "Torpedo Gunner's Mate - C",
-              "original_text": "Niall MacGinnis as Torpedo Gunner's Mate - C"
-            },
-            {
-              "actor": "Eric Portman",
-              "character": "On Hydrophones - L",
-              "original_text": "Eric Portman as On Hydrophones - L"
-            },
-            {
-              "actor": "Leslie Weston",
-              "character": "Leading Torpedo Operator - L",
-              "original_text": "Leslie Weston as Leading Torpedo Operator - L"
-            },
-            {
-              "actor": "Norman Williams",
-              "character": "Periscope Operator - 'Canada'",
-              "original_text": "Norman Williams as Periscope Operator - 'Canada'"
-            },
-            {
-              "actor": "Lionel Grose",
-              "character": "Torpedo Operator - 'Spud'",
-              "original_text": "Lionel Grose as Torpedo Operator - 'Spud'"
-            },
-            {
-              "actor": "David Peel",
-              "character": "Helmsman - 'Oxford'",
-              "original_text": "David Peel as Helmsman - 'Oxford'"
-            },
-            {
-              "actor": "Philip Godfrey",
-              "character": "Steward - 'Flunkey'",
-              "original_text": "Philip Godfrey as Steward - 'Flunkey'"
-            },
-            {
-              "actor": "Walter Gotell",
-              "character": "Luftwaffe Captain",
-              "original_text": "Walter Gotell as Luftwaffe Captain"
-            },
-            {
-              "actor": "Marie Ault",
-              "character": null,
-              "original_text": "Marie Ault"
-            }
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "original_title": {
-          "value": "We Dive at Dawn",
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High",
-          "evidence": null
-        },
-        "countries": {
-          "value": [
-            "United Kingdom"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "languages": {
-          "value": [
-            "German",
-            "English"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        }
-      },
-      "changes": [
-        {
-          "field": "runtime_minutes",
-          "action": "Filled empty field",
-          "previous_value": null,
-          "new_value": 98,
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "film_type",
-          "action": "Filled empty field",
-          "previous_value": null,
-          "new_value": "Feature film",
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "writers",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "J.B. Williams",
-            "Val Valentine",
-            "Frank Launder"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "genres",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "Action",
-            "Drama",
-            "War"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "cast",
-          "action": "Added array values",
-          "previous_value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "John Mills"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Eric Portman"
-            }
-          ],
-          "new_value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "John Mills"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Eric Portman"
-            },
-            {
-              "actor": "John Mills",
-              "character": "Captain - Lt. Taylor, R.N.",
-              "original_text": "John Mills as Captain - Lt. Taylor, R.N."
-            },
-            {
-              "actor": "Louis Bradfield",
-              "character": "First Officer - Lt. Brace, R.N.R.",
-              "original_text": "Louis Bradfield as First Officer - Lt. Brace, R.N.R."
-            },
-            {
-              "actor": "Ronald Millar",
-              "character": "Third Officer - Lt. Johnson, RNVR",
-              "original_text": "Ronald Millar as Third Officer - Lt. Johnson, RNVR"
-            },
-            {
-              "actor": "Jack Watling",
-              "character": "Navigating Officer - Lt. Gordon, R.N.",
-              "original_text": "Jack Watling as Navigating Officer - Lt. Gordon, R.N."
-            },
-            {
-              "actor": "Reginald Purdell",
-              "character": "Coxwain - C",
-              "original_text": "Reginald Purdell as Coxwain - C"
-            },
-            {
-              "actor": "Caven Watson",
-              "character": "Chief Engine Room Artificer - C",
-              "original_text": "Caven Watson as Chief Engine Room Artificer - C"
-            },
-            {
-              "actor": "Niall MacGinnis",
-              "character": "Torpedo Gunner's Mate - C",
-              "original_text": "Niall MacGinnis as Torpedo Gunner's Mate - C"
-            },
-            {
-              "actor": "Eric Portman",
-              "character": "On Hydrophones - L",
-              "original_text": "Eric Portman as On Hydrophones - L"
-            },
-            {
-              "actor": "Leslie Weston",
-              "character": "Leading Torpedo Operator - L",
-              "original_text": "Leslie Weston as Leading Torpedo Operator - L"
-            },
-            {
-              "actor": "Norman Williams",
-              "character": "Periscope Operator - 'Canada'",
-              "original_text": "Norman Williams as Periscope Operator - 'Canada'"
-            }
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "original_title",
-          "action": "Filled empty field",
-          "previous_value": null,
-          "new_value": "We Dive at Dawn",
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "countries",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "United Kingdom"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "languages",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "German",
-            "English"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "cast",
-          "action": "Added array values",
-          "previous_value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "John Mills"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Eric Portman"
-            },
-            {
-              "actor": "John Mills",
-              "character": "Captain - Lt. Taylor, R.N.",
-              "original_text": "John Mills as Captain - Lt. Taylor, R.N."
-            },
-            {
-              "actor": "Louis Bradfield",
-              "character": "First Officer - Lt. Brace, R.N.R.",
-              "original_text": "Louis Bradfield as First Officer - Lt. Brace, R.N.R."
-            },
-            {
-              "actor": "Ronald Millar",
-              "character": "Third Officer - Lt. Johnson, RNVR",
-              "original_text": "Ronald Millar as Third Officer - Lt. Johnson, RNVR"
-            },
-            {
-              "actor": "Jack Watling",
-              "character": "Navigating Officer - Lt. Gordon, R.N.",
-              "original_text": "Jack Watling as Navigating Officer - Lt. Gordon, R.N."
-            },
-            {
-              "actor": "Reginald Purdell",
-              "character": "Coxwain - C",
-              "original_text": "Reginald Purdell as Coxwain - C"
-            },
-            {
-              "actor": "Caven Watson",
-              "character": "Chief Engine Room Artificer - C",
-              "original_text": "Caven Watson as Chief Engine Room Artificer - C"
-            },
-            {
-              "actor": "Niall MacGinnis",
-              "character": "Torpedo Gunner's Mate - C",
-              "original_text": "Niall MacGinnis as Torpedo Gunner's Mate - C"
-            },
-            {
-              "actor": "Eric Portman",
-              "character": "On Hydrophones - L",
-              "original_text": "Eric Portman as On Hydrophones - L"
-            },
-            {
-              "actor": "Leslie Weston",
-              "character": "Leading Torpedo Operator - L",
-              "original_text": "Leslie Weston as Leading Torpedo Operator - L"
-            },
-            {
-              "actor": "Norman Williams",
-              "character": "Periscope Operator - 'Canada'",
-              "original_text": "Norman Williams as Periscope Operator - 'Canada'"
-            }
-          ],
-          "new_value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "John Mills"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Eric Portman"
-            },
-            {
-              "actor": "John Mills",
-              "character": "Captain - Lt. Taylor, R.N.",
-              "original_text": "John Mills as Captain - Lt. Taylor, R.N."
-            },
-            {
-              "actor": "Louis Bradfield",
-              "character": "First Officer - Lt. Brace, R.N.R.",
-              "original_text": "Louis Bradfield as First Officer - Lt. Brace, R.N.R."
-            },
-            {
-              "actor": "Ronald Millar",
-              "character": "Third Officer - Lt. Johnson, RNVR",
-              "original_text": "Ronald Millar as Third Officer - Lt. Johnson, RNVR"
-            },
-            {
-              "actor": "Jack Watling",
-              "character": "Navigating Officer - Lt. Gordon, R.N.",
-              "original_text": "Jack Watling as Navigating Officer - Lt. Gordon, R.N."
-            },
-            {
-              "actor": "Reginald Purdell",
-              "character": "Coxwain - C",
-              "original_text": "Reginald Purdell as Coxwain - C"
-            },
-            {
-              "actor": "Caven Watson",
-              "character": "Chief Engine Room Artificer - C",
-              "original_text": "Caven Watson as Chief Engine Room Artificer - C"
-            },
-            {
-              "actor": "Niall MacGinnis",
-              "character": "Torpedo Gunner's Mate - C",
-              "original_text": "Niall MacGinnis as Torpedo Gunner's Mate - C"
-            },
-            {
-              "actor": "Eric Portman",
-              "character": "On Hydrophones - L",
-              "original_text": "Eric Portman as On Hydrophones - L"
-            },
-            {
-              "actor": "Leslie Weston",
-              "character": "Leading Torpedo Operator - L",
-              "original_text": "Leslie Weston as Leading Torpedo Operator - L"
-            },
-            {
-              "actor": "Norman Williams",
-              "character": "Periscope Operator - 'Canada'",
-              "original_text": "Norman Williams as Periscope Operator - 'Canada'"
-            },
-            {
-              "actor": "Lionel Grose",
-              "character": "Torpedo Operator - 'Spud'",
-              "original_text": "Lionel Grose as Torpedo Operator - 'Spud'"
-            },
-            {
-              "actor": "David Peel",
-              "character": "Helmsman - 'Oxford'",
-              "original_text": "David Peel as Helmsman - 'Oxford'"
-            },
-            {
-              "actor": "Philip Godfrey",
-              "character": "Steward - 'Flunkey'",
-              "original_text": "Philip Godfrey as Steward - 'Flunkey'"
-            },
-            {
-              "actor": "Walter Gotell",
-              "character": "Luftwaffe Captain",
-              "original_text": "Walter Gotell as Luftwaffe Captain"
-            },
-            {
-              "actor": "Marie Ault",
-              "character": null,
-              "original_text": "Marie Ault"
-            }
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0036516/",
-            "https://www.themoviedb.org/movie/43519"
-          ],
-          "confidence": "High"
-        }
-      ],
-      "conflicts": [],
-      "review_notes": []
     }
   },
   {
@@ -145172,706 +143564,6 @@
           "sources": [
             "https://www.imdb.com/title/tt0280119/",
             "https://www.themoviedb.org/movie/840122"
-          ],
-          "confidence": "High"
-        }
-      ],
-      "conflicts": [],
-      "review_notes": []
-    }
-  },
-  {
-    "id": "sons-of-the-sea-1939-2",
-    "title": "Sons of the Sea",
-    "original_title": "Sons of the Sea",
-    "year": 1939,
-    "release_date": "1939-12-23",
-    "release_date_notes": "UK theatrical",
-    "film_type": "Feature film",
-    "runtime_minutes": 82,
-    "countries": [
-      "United Kingdom"
-    ],
-    "languages": [
-      "English"
-    ],
-    "studios": [
-      "British Consolidated",
-      "Grand National Pictures (UK distribution)"
-    ],
-    "directors": [
-      "Maurice Elvey"
-    ],
-    "writers": [
-      "Gerald Elliott",
-      "Maurice Elvey",
-      "Reginald Long",
-      "D. William Woolf",
-      "George Barraud"
-    ],
-    "cast": [
-      {
-        "actor": "Leslie Banks",
-        "character": "Captain Hyde",
-        "original_text": "Leslie Banks as Captain Hyde"
-      },
-      {
-        "actor": "Kay Walsh",
-        "character": "Alison Devar",
-        "original_text": "Kay Walsh as Alison Devar"
-      },
-      {
-        "actor": "Mackenzie Ward",
-        "character": "Newton Hulls",
-        "original_text": "Mackenzie Ward as Newton Hulls"
-      },
-      {
-        "actor": "Cecil Parker",
-        "character": "Commander Herbert",
-        "original_text": "Cecil Parker as Commander Herbert"
-      },
-      {
-        "actor": "Simon Lack",
-        "character": "Philip Hyde",
-        "original_text": "Simon Lack as Philip Hyde"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Ellen Pollock"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Nigel Stock"
-      },
-      {
-        "actor": "Ian Fleming",
-        "character": "Naval Intelligence Officer",
-        "original_text": "Ian Fleming as Naval Intelligence Officer"
-      },
-      {
-        "actor": "Ellen Pollock",
-        "character": "Margaret Hulls",
-        "original_text": "Ellen Pollock as Margaret Hulls"
-      },
-      {
-        "actor": "Peter Shaw",
-        "character": "Lt. John Strepte",
-        "original_text": "Peter Shaw as Lt. John Strepte"
-      },
-      {
-        "actor": "Kynaston Reeves",
-        "character": "Professor Devar",
-        "original_text": "Kynaston Reeves as Professor Devar"
-      },
-      {
-        "actor": "Nigel Stock",
-        "character": "Rudd",
-        "original_text": "Nigel Stock as Rudd"
-      },
-      {
-        "actor": "Charles Eaton",
-        "character": "Commander-in-Chief",
-        "original_text": "Charles Eaton as Commander-in-Chief"
-      },
-      {
-        "actor": "Gordon Begg",
-        "character": "Waiter",
-        "original_text": "Gordon Begg as Waiter"
-      },
-      {
-        "actor": "Robert Field",
-        "character": "Insp. Blake",
-        "original_text": "Robert Field as Insp. Blake"
-      }
-    ],
-    "genres": [
-      "Thriller",
-      "Drama",
-      "War"
-    ],
-    "historical_periods": [
-      "World War I",
-      "World War II"
-    ],
-    "historical_figures": [],
-    "maritime_categories": [
-      "Naval warfare"
-    ],
-    "maritime_topics": [],
-    "vessels": [],
-    "bodies_of_water": [],
-    "ports_and_locations": [],
-    "maritime_occupations": [],
-    "based_on": {
-      "type": null,
-      "title": null,
-      "author": null
-    },
-    "music": {
-      "composers": [],
-      "songs_or_themes": [],
-      "notes": [
-        "No separately credited score identified; sound recording by Leo Wilkins"
-      ]
-    },
-    "awards": [],
-    "watch_links": [],
-    "maritime_connections": "Set almost entirely within and around the Britannia Royal Naval College at Dartmouth, the film uses the Royal Navy's officer training institution as the stage for a WWI-era spy thriller involving German sabotage, murder, and stolen naval intelligence about minefields. The naval setting is central rather than incidental — the plot turns on the hierarchies, access points, and procedural routines of a working naval college. Of notable technical distinction: this is the only feature film ever shot entirely in Dufaycolor, a British color process that was a short-lived rival to Technicolor, making it a unique document of late-1930s British color cinematography as well as naval institution life on the eve of WWII.",
-    "reflection": "The 1939 film's cast includes an actor named Ian Fleming — this is not the James Bond author but a British character actor who appeared in a Naval Intelligence Officer role; the coincidence is striking given Fleming's own wartime Naval Intelligence career.",
-    "review_notes": [
-      "duplicate: Duplicate generated ID base 'sons-of-the-sea-1939'; stable suffix 2 added.",
-      "cast: Could not confidently separate actor and character in 'Ellen Pollock'.",
-      "cast: Could not confidently separate actor and character in 'Nigel Stock'.",
-      "duplicate: Exact duplicate title-year combination; related IDs: sons-of-the-sea-1939."
-    ],
-    "legacy_record": {
-      "title": "Sons of the Sea",
-      "year": 1939,
-      "watch_link": null,
-      "release_date": "December 23, 1939 (UK theatrical)",
-      "studio": "British Consolidated / Grand National Pictures (UK distribution)",
-      "director": "Maurice Elvey",
-      "lead_actors": [
-        "Leslie Banks as Captain Hyde",
-        "Kay Walsh as Alison Devar",
-        "Mackenzie Ward as Newton Hulls",
-        "Cecil Parker as Commander Herbert",
-        "Simon Lack as Philip Hyde",
-        "Ellen Pollock",
-        "Nigel Stock",
-        "Ian Fleming as Naval Intelligence Officer"
-      ],
-      "awards": null,
-      "music": [
-        "No separately credited score identified; sound recording by Leo Wilkins"
-      ],
-      "maritime_connections": "Set almost entirely within and around the Britannia Royal Naval College at Dartmouth, the film uses the Royal Navy's officer training institution as the stage for a WWI-era spy thriller involving German sabotage, murder, and stolen naval intelligence about minefields. The naval setting is central rather than incidental — the plot turns on the hierarchies, access points, and procedural routines of a working naval college. Of notable technical distinction: this is the only feature film ever shot entirely in Dufaycolor, a British color process that was a short-lived rival to Technicolor, making it a unique document of late-1930s British color cinematography as well as naval institution life on the eve of WWII.",
-      "reflection": "The 1939 film's cast includes an actor named Ian Fleming — this is not the James Bond author but a British character actor who appeared in a Naval Intelligence Officer role; the coincidence is striking given Fleming's own wartime Naval Intelligence career."
-    },
-    "enrichment": {
-      "status": "Enriched",
-      "processed_at": "2026-07-23T15:21:47Z",
-      "match": {
-        "imdb_id": "tt0031954",
-        "tmdb_id": 180793,
-        "tmdb_media_type": "movie",
-        "confidence": "High",
-        "confidence_score": 100,
-        "method": "Exact title/year confirmed by director",
-        "candidate_count": 1
-      },
-      "sources": [
-        {
-          "source": "IMDb datasets",
-          "source_record_id": "tt0031954",
-          "url": "https://www.imdb.com/title/tt0031954/",
-          "retrieved_at": "2026-07-23T15:21:47Z"
-        },
-        {
-          "source": "TMDB",
-          "source_record_id": "180793",
-          "url": "https://www.themoviedb.org/movie/180793",
-          "retrieved_at": "2026-07-23T15:21:47Z"
-        }
-      ],
-      "field_provenance": {
-        "runtime_minutes": {
-          "value": 82,
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High",
-          "evidence": null
-        },
-        "writers": {
-          "value": [
-            "Gerald Elliott",
-            "Maurice Elvey",
-            "Reginald Long",
-            "D. William Woolf",
-            "George Barraud"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "genres": {
-          "value": [
-            "Thriller",
-            "Drama",
-            "War"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "cast": {
-          "value": [
-            {
-              "actor": "Leslie Banks",
-              "character": "Captain Hyde",
-              "original_text": "Leslie Banks as Captain Hyde"
-            },
-            {
-              "actor": "Kay Walsh",
-              "character": "Alison Devar",
-              "original_text": "Kay Walsh as Alison Devar"
-            },
-            {
-              "actor": "Mackenzie Ward",
-              "character": "Newton Hulls",
-              "original_text": "Mackenzie Ward as Newton Hulls"
-            },
-            {
-              "actor": "Cecil Parker",
-              "character": "Commander Herbert",
-              "original_text": "Cecil Parker as Commander Herbert"
-            },
-            {
-              "actor": "Simon Lack",
-              "character": "Philip Hyde",
-              "original_text": "Simon Lack as Philip Hyde"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Ellen Pollock"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Nigel Stock"
-            },
-            {
-              "actor": "Ian Fleming",
-              "character": "Naval Intelligence Officer",
-              "original_text": "Ian Fleming as Naval Intelligence Officer"
-            },
-            {
-              "actor": "Ellen Pollock",
-              "character": "Margaret Hulls",
-              "original_text": "Ellen Pollock as Margaret Hulls"
-            },
-            {
-              "actor": "Peter Shaw",
-              "character": "Lt. John Strepte",
-              "original_text": "Peter Shaw as Lt. John Strepte"
-            },
-            {
-              "actor": "Kynaston Reeves",
-              "character": "Professor Devar",
-              "original_text": "Kynaston Reeves as Professor Devar"
-            },
-            {
-              "actor": "Nigel Stock",
-              "character": "Rudd",
-              "original_text": "Nigel Stock as Rudd"
-            },
-            {
-              "actor": "Charles Eaton",
-              "character": "Commander-in-Chief",
-              "original_text": "Charles Eaton as Commander-in-Chief"
-            },
-            {
-              "actor": "Gordon Begg",
-              "character": "Waiter",
-              "original_text": "Gordon Begg as Waiter"
-            },
-            {
-              "actor": "Robert Field",
-              "character": "Insp. Blake",
-              "original_text": "Robert Field as Insp. Blake"
-            }
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "original_title": {
-          "value": "Sons of the Sea",
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High",
-          "evidence": null
-        },
-        "countries": {
-          "value": [
-            "United Kingdom"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "languages": {
-          "value": [
-            "English"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        }
-      },
-      "changes": [
-        {
-          "field": "runtime_minutes",
-          "action": "Filled empty field",
-          "previous_value": null,
-          "new_value": 82,
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "writers",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "Gerald Elliott",
-            "Maurice Elvey",
-            "Reginald Long",
-            "D. William Woolf",
-            "George Barraud"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "genres",
-          "action": "Added array values",
-          "previous_value": [
-            "Thriller"
-          ],
-          "new_value": [
-            "Thriller",
-            "Drama",
-            "War"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "cast",
-          "action": "Added array values",
-          "previous_value": [
-            {
-              "actor": "Leslie Banks",
-              "character": "Captain Hyde",
-              "original_text": "Leslie Banks as Captain Hyde"
-            },
-            {
-              "actor": "Kay Walsh",
-              "character": "Alison Devar",
-              "original_text": "Kay Walsh as Alison Devar"
-            },
-            {
-              "actor": "Mackenzie Ward",
-              "character": "Newton Hulls",
-              "original_text": "Mackenzie Ward as Newton Hulls"
-            },
-            {
-              "actor": "Cecil Parker",
-              "character": "Commander Herbert",
-              "original_text": "Cecil Parker as Commander Herbert"
-            },
-            {
-              "actor": "Simon Lack",
-              "character": "Philip Hyde",
-              "original_text": "Simon Lack as Philip Hyde"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Ellen Pollock"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Nigel Stock"
-            },
-            {
-              "actor": "Ian Fleming",
-              "character": "Naval Intelligence Officer",
-              "original_text": "Ian Fleming as Naval Intelligence Officer"
-            }
-          ],
-          "new_value": [
-            {
-              "actor": "Leslie Banks",
-              "character": "Captain Hyde",
-              "original_text": "Leslie Banks as Captain Hyde"
-            },
-            {
-              "actor": "Kay Walsh",
-              "character": "Alison Devar",
-              "original_text": "Kay Walsh as Alison Devar"
-            },
-            {
-              "actor": "Mackenzie Ward",
-              "character": "Newton Hulls",
-              "original_text": "Mackenzie Ward as Newton Hulls"
-            },
-            {
-              "actor": "Cecil Parker",
-              "character": "Commander Herbert",
-              "original_text": "Cecil Parker as Commander Herbert"
-            },
-            {
-              "actor": "Simon Lack",
-              "character": "Philip Hyde",
-              "original_text": "Simon Lack as Philip Hyde"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Ellen Pollock"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Nigel Stock"
-            },
-            {
-              "actor": "Ian Fleming",
-              "character": "Naval Intelligence Officer",
-              "original_text": "Ian Fleming as Naval Intelligence Officer"
-            },
-            {
-              "actor": "Ellen Pollock",
-              "character": "Margaret Hulls",
-              "original_text": "Ellen Pollock as Margaret Hulls"
-            },
-            {
-              "actor": "Peter Shaw",
-              "character": "Lt. John Strepte",
-              "original_text": "Peter Shaw as Lt. John Strepte"
-            },
-            {
-              "actor": "Kynaston Reeves",
-              "character": "Professor Devar",
-              "original_text": "Kynaston Reeves as Professor Devar"
-            },
-            {
-              "actor": "Nigel Stock",
-              "character": "Rudd",
-              "original_text": "Nigel Stock as Rudd"
-            }
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "original_title",
-          "action": "Filled empty field",
-          "previous_value": null,
-          "new_value": "Sons of the Sea",
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "countries",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "United Kingdom"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "languages",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "English"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "cast",
-          "action": "Added array values",
-          "previous_value": [
-            {
-              "actor": "Leslie Banks",
-              "character": "Captain Hyde",
-              "original_text": "Leslie Banks as Captain Hyde"
-            },
-            {
-              "actor": "Kay Walsh",
-              "character": "Alison Devar",
-              "original_text": "Kay Walsh as Alison Devar"
-            },
-            {
-              "actor": "Mackenzie Ward",
-              "character": "Newton Hulls",
-              "original_text": "Mackenzie Ward as Newton Hulls"
-            },
-            {
-              "actor": "Cecil Parker",
-              "character": "Commander Herbert",
-              "original_text": "Cecil Parker as Commander Herbert"
-            },
-            {
-              "actor": "Simon Lack",
-              "character": "Philip Hyde",
-              "original_text": "Simon Lack as Philip Hyde"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Ellen Pollock"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Nigel Stock"
-            },
-            {
-              "actor": "Ian Fleming",
-              "character": "Naval Intelligence Officer",
-              "original_text": "Ian Fleming as Naval Intelligence Officer"
-            },
-            {
-              "actor": "Ellen Pollock",
-              "character": "Margaret Hulls",
-              "original_text": "Ellen Pollock as Margaret Hulls"
-            },
-            {
-              "actor": "Peter Shaw",
-              "character": "Lt. John Strepte",
-              "original_text": "Peter Shaw as Lt. John Strepte"
-            },
-            {
-              "actor": "Kynaston Reeves",
-              "character": "Professor Devar",
-              "original_text": "Kynaston Reeves as Professor Devar"
-            },
-            {
-              "actor": "Nigel Stock",
-              "character": "Rudd",
-              "original_text": "Nigel Stock as Rudd"
-            }
-          ],
-          "new_value": [
-            {
-              "actor": "Leslie Banks",
-              "character": "Captain Hyde",
-              "original_text": "Leslie Banks as Captain Hyde"
-            },
-            {
-              "actor": "Kay Walsh",
-              "character": "Alison Devar",
-              "original_text": "Kay Walsh as Alison Devar"
-            },
-            {
-              "actor": "Mackenzie Ward",
-              "character": "Newton Hulls",
-              "original_text": "Mackenzie Ward as Newton Hulls"
-            },
-            {
-              "actor": "Cecil Parker",
-              "character": "Commander Herbert",
-              "original_text": "Cecil Parker as Commander Herbert"
-            },
-            {
-              "actor": "Simon Lack",
-              "character": "Philip Hyde",
-              "original_text": "Simon Lack as Philip Hyde"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Ellen Pollock"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Nigel Stock"
-            },
-            {
-              "actor": "Ian Fleming",
-              "character": "Naval Intelligence Officer",
-              "original_text": "Ian Fleming as Naval Intelligence Officer"
-            },
-            {
-              "actor": "Ellen Pollock",
-              "character": "Margaret Hulls",
-              "original_text": "Ellen Pollock as Margaret Hulls"
-            },
-            {
-              "actor": "Peter Shaw",
-              "character": "Lt. John Strepte",
-              "original_text": "Peter Shaw as Lt. John Strepte"
-            },
-            {
-              "actor": "Kynaston Reeves",
-              "character": "Professor Devar",
-              "original_text": "Kynaston Reeves as Professor Devar"
-            },
-            {
-              "actor": "Nigel Stock",
-              "character": "Rudd",
-              "original_text": "Nigel Stock as Rudd"
-            },
-            {
-              "actor": "Charles Eaton",
-              "character": "Commander-in-Chief",
-              "original_text": "Charles Eaton as Commander-in-Chief"
-            },
-            {
-              "actor": "Gordon Begg",
-              "character": "Waiter",
-              "original_text": "Gordon Begg as Waiter"
-            },
-            {
-              "actor": "Robert Field",
-              "character": "Insp. Blake",
-              "original_text": "Robert Field as Insp. Blake"
-            }
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0031954/",
-            "https://www.themoviedb.org/movie/180793"
           ],
           "confidence": "High"
         }
