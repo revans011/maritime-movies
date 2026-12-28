@@ -32303,10 +32303,12 @@
     "original_title": "Ebb Tide",
     "year": 1937,
     "release_date": "1937-11-17",
-    "release_date_notes": "USA",
+    "release_date_notes": "November 17, 1937 in New York City; November 26, 1937 in the United States, per Wikipedia",
     "film_type": "Feature film",
     "runtime_minutes": 94,
-    "countries": [],
+    "countries": [
+      "United States of America"
+    ],
     "languages": [
       "English"
     ],
@@ -32373,11 +32375,6 @@
         "original_text": "Harry Field as Tahiera"
       },
       {
-        "actor": "Oskar Homolka",
-        "character": "Capt. Jakob Therbecke",
-        "original_text": "Oskar Homolka as Capt. Jakob Therbecke"
-      },
-      {
         "actor": "Arthur B. Allen",
         "character": "Native Sailor",
         "original_text": "Arthur B. Allen as Native Sailor"
@@ -32408,7 +32405,9 @@
       "Drama",
       "Romance"
     ],
-    "historical_periods": [],
+    "historical_periods": [
+      "Nineteenth century"
+    ],
     "historical_figures": [],
     "maritime_categories": [
       "Maritime law and crime"
@@ -32416,28 +32415,55 @@
     "maritime_topics": [
       "mutiny"
     ],
-    "vessels": [],
-    "bodies_of_water": [],
+    "vessels": [
+      {
+        "name": "Golden State",
+        "type": "schooner",
+        "fictional": null,
+        "original_text": "schooner (the Golden State)"
+      }
+    ],
+    "bodies_of_water": [
+      "Pacific"
+    ],
     "ports_and_locations": [],
-    "maritime_occupations": [],
+    "maritime_occupations": [
+      "sailor",
+      "captain"
+    ],
     "based_on": {
-      "type": null,
-      "title": null,
-      "author": null
+      "type": "novella",
+      "title": "The Ebb-Tide",
+      "author": "Robert Louis Stevenson and Lloyd Osbourne"
     },
     "music": {
-      "composers": [],
-      "songs_or_themes": [],
-      "notes": [
+      "composers": [
+        "Victor Young"
+      ],
+      "songs_or_themes": [
         "Theme song \"Ebb Tide\" composed by Leo Robin and Ralph Rainger"
-      ]
+      ],
+      "notes": []
     },
     "awards": [],
     "watch_links": [],
-    "maritime_connections": "Based on a Robert Louis Stevenson novel, the story involves expatriates sailing a schooner in the South Seas, delivering cargo amid storms and intrigue.",
-    "reflection": "Adapting Stevenson's adventure, *Ebb Tide* evokes the romantic escapism of South Seas tales like *Mutiny on the Bounty* (1935), using the ocean as a backdrop for moral decay and redemption. It represents pre-war maritime films' blend of exoticism and peril, setting the stage for post-war realism in sea adventures.",
+    "maritime_connections": [
+      "Based on a Robert Louis Stevenson novel, the story involves expatriates sailing a schooner in the South Seas, delivering cargo amid storms and intrigue.",
+      "Based on the 1894 novella The Ebb-Tide by Robert Louis Stevenson and Lloyd Osbourne",
+      "Three derelict sailors commandeer a schooner (the Golden State) whose captain and crew have died of smallpox",
+      "Set in the South Seas; voyage from Tehua toward Peru, then wrecked on a remote island",
+      "The ship's cargo of champagne becomes the object of a marine insurance fraud because it is really water, in one version",
+      "The daughter of the deceased captain stows away aboard the schooner"
+    ],
+    "reflection": [
+      "Adapting Stevenson's adventure, *Ebb Tide* evokes the romantic escapism of South Seas tales like *Mutiny on the Bounty* (1935), using the ocean as a backdrop for moral decay and redemption. It represents pre-war maritime films' blend of exoticism and peril, setting the stage for post-war realism in sea adventures.",
+      "Paramount's third filming of the Stevenson/Osbourne novella, and the first in color — the Technicolor photography was the main selling point. A dour, sun-scorched South Seas moral tale, more psychologically dark than the South Seas adventure genre usually allowed. Oscar Homolka (in his American film debut) dominates; Lloyd Nolan's quietly menacing turn as the island's self-appointed 'god' is the critical consensus highlight. Frances Farmer's only color film. The maritime premise — desperate men taking a dead captain's plague ship as their own — is genuinely nightmarish in concept, though the execution goes full melodrama.",
+      "There are several versions of this film, including one from 1998 on Tubi at https://link.tubi.tv/ibcC9NYbR3b. It is called The Ebb-Tide and stars Robbie Coltrane, best known for playing Rubeus Hagrid in the Harry Potter series."
+    ],
     "review_notes": [
-      "duplicate: Exact duplicate title-year combination; related IDs: ebb-tide-1937-2."
+      "Merged from duplicate records ebb-tide-1937 and ebb-tide-1937-2",
+      "Checked against Wikipedia: https://en.wikipedia.org/wiki/Ebb_Tide_(1937_film)",
+      "The ship name Golden State comes from the earlier catalogue record; Wikipedia does not name the ship"
     ],
     "legacy_record": {
       "title": "Ebb Tide",
@@ -67105,9 +67131,9 @@
     "ports_and_locations": [],
     "maritime_occupations": [],
     "based_on": {
-      "type": "unspecified source",
-      "title": "the tragic story of Convoy PQ 17, which in July 1942 was ordered to scatter",
-      "author": "the British Admiralty, leaving the merchant ships exposed to devastating German air and submarine attacks"
+      "type": null,
+      "title": null,
+      "author": null
     },
     "music": {
       "composers": [],
@@ -92186,9 +92212,9 @@
     ],
     "maritime_occupations": [],
     "based_on": {
-      "type": "unspecified source",
-      "title": "a manga",
-      "author": "Norifusa Mita, it dramatises the budget hearings and bureaucratic manoeuvres that led to Japan's most famous warship"
+      "type": "manga",
+      "title": null,
+      "author": "Norifusa Mita"
     },
     "music": {
       "composers": [],
@@ -107734,9 +107760,9 @@
       "sailor"
     ],
     "based_on": {
-      "type": "unspecified source",
-      "title": "a story",
-      "author": "naval author Nicholas Monsarrat, it reflects post-World War II maritime culture and the transition of naval personnel to civilian life"
+      "type": "short story",
+      "title": "The Ship That Died of Shame",
+      "author": "Nicholas Monsarrat"
     },
     "music": {
       "composers": [],
@@ -130580,828 +130606,6 @@
     }
   },
   {
-    "id": "ebb-tide-1937-2",
-    "title": "Ebb Tide",
-    "original_title": "Ebb Tide",
-    "year": 1937,
-    "release_date": "1937-11-26",
-    "release_date_notes": null,
-    "film_type": "Feature film",
-    "runtime_minutes": 94,
-    "countries": [],
-    "languages": [
-      "English"
-    ],
-    "studios": [
-      "Paramount Pictures"
-    ],
-    "directors": [
-      "James P. Hogan"
-    ],
-    "writers": [
-      "Bertram Millhauser",
-      "Robert Louis Stevenson",
-      "Lloyd Osbourne"
-    ],
-    "cast": [
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Oscar Homolka"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Frances Farmer"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Ray Milland"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Lloyd Nolan"
-      },
-      {
-        "actor": null,
-        "character": null,
-        "original_text": "Barry Fitzgerald"
-      },
-      {
-        "actor": "Oscar Homolka",
-        "character": "Capt. Jakob Therbecke",
-        "original_text": "Oscar Homolka as Capt. Jakob Therbecke"
-      },
-      {
-        "actor": "Frances Farmer",
-        "character": "Faith Wishart",
-        "original_text": "Frances Farmer as Faith Wishart"
-      },
-      {
-        "actor": "Ray Milland",
-        "character": "Robert Herrick",
-        "original_text": "Ray Milland as Robert Herrick"
-      },
-      {
-        "actor": "Lloyd Nolan",
-        "character": "Attwater",
-        "original_text": "Lloyd Nolan as Attwater"
-      },
-      {
-        "actor": "Barry Fitzgerald",
-        "character": "Huish",
-        "original_text": "Barry Fitzgerald as Huish"
-      },
-      {
-        "actor": "Charles Judels",
-        "character": "Port Doctor",
-        "original_text": "Charles Judels as Port Doctor"
-      },
-      {
-        "actor": "Charles Stevens",
-        "character": "Uncle Ned",
-        "original_text": "Charles Stevens as Uncle Ned"
-      },
-      {
-        "actor": "David Torrence",
-        "character": "Tapena Tom",
-        "original_text": "David Torrence as Tapena Tom"
-      },
-      {
-        "actor": "Lina Basquette",
-        "character": "Attwater's Servant",
-        "original_text": "Lina Basquette as Attwater's Servant"
-      },
-      {
-        "actor": "Harry Field",
-        "character": "Tahiera",
-        "original_text": "Harry Field as Tahiera"
-      },
-      {
-        "actor": "Oskar Homolka",
-        "character": "Capt. Jakob Therbecke",
-        "original_text": "Oskar Homolka as Capt. Jakob Therbecke"
-      },
-      {
-        "actor": "Arthur B. Allen",
-        "character": "Native Sailor",
-        "original_text": "Arthur B. Allen as Native Sailor"
-      },
-      {
-        "actor": "Eugene Beday",
-        "character": "Port Officer",
-        "original_text": "Eugene Beday as Port Officer"
-      },
-      {
-        "actor": "Nancy Chaplin",
-        "character": "Woman",
-        "original_text": "Nancy Chaplin as Woman"
-      },
-      {
-        "actor": "Sonny Chorre",
-        "character": "Attwater's Guard",
-        "original_text": "Sonny Chorre as Attwater's Guard"
-      },
-      {
-        "actor": "J.J. Clark",
-        "character": "Tourist",
-        "original_text": "J.J. Clark as Tourist"
-      }
-    ],
-    "genres": [
-      "Adventure",
-      "Drama",
-      "Romance"
-    ],
-    "historical_periods": [
-      "Nineteenth century"
-    ],
-    "historical_figures": [],
-    "maritime_categories": [],
-    "maritime_topics": [],
-    "vessels": [
-      {
-        "name": "Golden State",
-        "type": "schooner",
-        "fictional": null,
-        "original_text": "schooner (the Golden State)"
-      },
-      {
-        "name": "Paramount's",
-        "type": "schooner",
-        "fictional": null,
-        "original_text": "schooner Paramount's"
-      }
-    ],
-    "bodies_of_water": [],
-    "ports_and_locations": [],
-    "maritime_occupations": [
-      "sailor",
-      "captain"
-    ],
-    "based_on": {
-      "type": "unspecified source",
-      "title": "the 1894 novella The Ebb-Tide",
-      "author": "Robert Louis Stevenson and Lloyd Osbourne Three derelict sailors commandeer a schooner (the Golden State) whose captain and crew have died of smallpox Set in the South Seas"
-    },
-    "music": {
-      "composers": [],
-      "songs_or_themes": [],
-      "notes": [
-        "Victor Young"
-      ]
-    },
-    "awards": [],
-    "watch_links": [],
-    "maritime_connections": [
-      "Based on the 1894 novella The Ebb-Tide by Robert Louis Stevenson and Lloyd Osbourne",
-      "Three derelict sailors commandeer a schooner (the Golden State) whose captain and crew have died of smallpox",
-      "Set in the South Seas; voyage from Tehua toward Peru, then wrecked on a remote island",
-      "The ship's cargo of champagne becomes the object of a marine insurance fraud because it is really water, in one version",
-      "The daughter of the deceased captain stows away aboard the schooner"
-    ],
-    "reflection": [
-      "Paramount's third filming of the Stevenson/Osbourne novella, and the first in color — the Technicolor photography was the main selling point. A dour, sun-scorched South Seas moral tale, more psychologically dark than the South Seas adventure genre usually allowed. Oscar Homolka (in his American film debut) dominates; Lloyd Nolan's quietly menacing turn as the island's self-appointed 'god' is the critical consensus highlight. Frances Farmer's only color film. The maritime premise — desperate men taking a dead captain's plague ship as their own — is genuinely nightmarish in concept, though the execution goes full melodrama. Worth noting: this is the same source material adapted by the French the year before as Les Mutinés de l'Elseneur (not to be confused with the Elsinore film below).",
-      "There are several versions of this film, including one from 1998 on Tubi at https://link.tubi.tv/ibcC9NYbR3b. It is called The Ebb-Tide and stars Robbie Coltrane, best known for playing Rubeus Hagrid in the Harry Potter series."
-    ],
-    "review_notes": [
-      "duplicate: Duplicate generated ID base 'ebb-tide-1937'; stable suffix 2 added.",
-      "maritime_connections: Original field is an array; preserved exactly rather than coercing protected text.",
-      "reflection: Original field is an array; preserved exactly rather than coercing protected text.",
-      "cast: Could not confidently separate actor and character in 'Oscar Homolka'.",
-      "cast: Could not confidently separate actor and character in 'Frances Farmer'.",
-      "cast: Could not confidently separate actor and character in 'Ray Milland'.",
-      "cast: Could not confidently separate actor and character in 'Lloyd Nolan'.",
-      "cast: Could not confidently separate actor and character in 'Barry Fitzgerald'.",
-      "music: Original music field was not an array.",
-      "duplicate: Exact duplicate title-year combination; related IDs: ebb-tide-1937."
-    ],
-    "legacy_record": {
-      "title": "Ebb Tide",
-      "year": 1937,
-      "watch_link": null,
-      "release_date": "November 26, 1937",
-      "studio": "Paramount Pictures",
-      "director": "James P. Hogan",
-      "lead_actors": [
-        "Oscar Homolka",
-        "Frances Farmer",
-        "Ray Milland",
-        "Lloyd Nolan",
-        "Barry Fitzgerald"
-      ],
-      "awards": null,
-      "music": "Victor Young",
-      "maritime_connections": [
-        "Based on the 1894 novella The Ebb-Tide by Robert Louis Stevenson and Lloyd Osbourne",
-        "Three derelict sailors commandeer a schooner (the Golden State) whose captain and crew have died of smallpox",
-        "Set in the South Seas; voyage from Tehua toward Peru, then wrecked on a remote island",
-        "The ship's cargo of champagne becomes the object of a marine insurance fraud because it is really water, in one version",
-        "The daughter of the deceased captain stows away aboard the schooner"
-      ],
-      "reflection": [
-        "Paramount's third filming of the Stevenson/Osbourne novella, and the first in color — the Technicolor photography was the main selling point. A dour, sun-scorched South Seas moral tale, more psychologically dark than the South Seas adventure genre usually allowed. Oscar Homolka (in his American film debut) dominates; Lloyd Nolan's quietly menacing turn as the island's self-appointed 'god' is the critical consensus highlight. Frances Farmer's only color film. The maritime premise — desperate men taking a dead captain's plague ship as their own — is genuinely nightmarish in concept, though the execution goes full melodrama. Worth noting: this is the same source material adapted by the French the year before as Les Mutinés de l'Elseneur (not to be confused with the Elsinore film below).",
-        "There are several versions of this film, including one from 1998 on Tubi at https://link.tubi.tv/ibcC9NYbR3b. It is called The Ebb-Tide and stars Robbie Coltrane, best known for playing Rubeus Hagrid in the Harry Potter series."
-      ]
-    },
-    "enrichment": {
-      "status": "Enriched",
-      "processed_at": "2026-07-23T15:21:47Z",
-      "match": {
-        "imdb_id": "tt0028817",
-        "tmdb_id": 245229,
-        "tmdb_media_type": "movie",
-        "confidence": "High",
-        "confidence_score": 100,
-        "method": "Exact title/year confirmed by director",
-        "candidate_count": 1
-      },
-      "sources": [
-        {
-          "source": "IMDb datasets",
-          "source_record_id": "tt0028817",
-          "url": "https://www.imdb.com/title/tt0028817/",
-          "retrieved_at": "2026-07-23T15:21:47Z"
-        },
-        {
-          "source": "TMDB",
-          "source_record_id": "245229",
-          "url": "https://www.themoviedb.org/movie/245229",
-          "retrieved_at": "2026-07-23T15:21:47Z"
-        }
-      ],
-      "field_provenance": {
-        "runtime_minutes": {
-          "value": 94,
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High",
-          "evidence": null
-        },
-        "film_type": {
-          "value": "Feature film",
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High",
-          "evidence": null
-        },
-        "writers": {
-          "value": [
-            "Bertram Millhauser",
-            "Robert Louis Stevenson",
-            "Lloyd Osbourne"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "genres": {
-          "value": [
-            "Adventure",
-            "Drama",
-            "Romance"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "cast": {
-          "value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Oscar Homolka"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Frances Farmer"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Ray Milland"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Lloyd Nolan"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Barry Fitzgerald"
-            },
-            {
-              "actor": "Oscar Homolka",
-              "character": "Capt. Jakob Therbecke",
-              "original_text": "Oscar Homolka as Capt. Jakob Therbecke"
-            },
-            {
-              "actor": "Frances Farmer",
-              "character": "Faith Wishart",
-              "original_text": "Frances Farmer as Faith Wishart"
-            },
-            {
-              "actor": "Ray Milland",
-              "character": "Robert Herrick",
-              "original_text": "Ray Milland as Robert Herrick"
-            },
-            {
-              "actor": "Lloyd Nolan",
-              "character": "Attwater",
-              "original_text": "Lloyd Nolan as Attwater"
-            },
-            {
-              "actor": "Barry Fitzgerald",
-              "character": "Huish",
-              "original_text": "Barry Fitzgerald as Huish"
-            },
-            {
-              "actor": "Charles Judels",
-              "character": "Port Doctor",
-              "original_text": "Charles Judels as Port Doctor"
-            },
-            {
-              "actor": "Charles Stevens",
-              "character": "Uncle Ned",
-              "original_text": "Charles Stevens as Uncle Ned"
-            },
-            {
-              "actor": "David Torrence",
-              "character": "Tapena Tom",
-              "original_text": "David Torrence as Tapena Tom"
-            },
-            {
-              "actor": "Lina Basquette",
-              "character": "Attwater's Servant",
-              "original_text": "Lina Basquette as Attwater's Servant"
-            },
-            {
-              "actor": "Harry Field",
-              "character": "Tahiera",
-              "original_text": "Harry Field as Tahiera"
-            },
-            {
-              "actor": "Oskar Homolka",
-              "character": "Capt. Jakob Therbecke",
-              "original_text": "Oskar Homolka as Capt. Jakob Therbecke"
-            },
-            {
-              "actor": "Arthur B. Allen",
-              "character": "Native Sailor",
-              "original_text": "Arthur B. Allen as Native Sailor"
-            },
-            {
-              "actor": "Eugene Beday",
-              "character": "Port Officer",
-              "original_text": "Eugene Beday as Port Officer"
-            },
-            {
-              "actor": "Nancy Chaplin",
-              "character": "Woman",
-              "original_text": "Nancy Chaplin as Woman"
-            },
-            {
-              "actor": "Sonny Chorre",
-              "character": "Attwater's Guard",
-              "original_text": "Sonny Chorre as Attwater's Guard"
-            },
-            {
-              "actor": "J.J. Clark",
-              "character": "Tourist",
-              "original_text": "J.J. Clark as Tourist"
-            }
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        },
-        "original_title": {
-          "value": "Ebb Tide",
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High",
-          "evidence": null
-        },
-        "languages": {
-          "value": [
-            "English"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High",
-          "evidence": "Added source-supported values without removing existing values."
-        }
-      },
-      "changes": [
-        {
-          "field": "runtime_minutes",
-          "action": "Filled empty field",
-          "previous_value": null,
-          "new_value": 94,
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "film_type",
-          "action": "Filled empty field",
-          "previous_value": null,
-          "new_value": "Feature film",
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "writers",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "Bertram Millhauser",
-            "Robert Louis Stevenson",
-            "Lloyd Osbourne"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "genres",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "Adventure",
-            "Drama",
-            "Romance"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "cast",
-          "action": "Added array values",
-          "previous_value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Oscar Homolka"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Frances Farmer"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Ray Milland"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Lloyd Nolan"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Barry Fitzgerald"
-            }
-          ],
-          "new_value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Oscar Homolka"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Frances Farmer"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Ray Milland"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Lloyd Nolan"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Barry Fitzgerald"
-            },
-            {
-              "actor": "Oscar Homolka",
-              "character": "Capt. Jakob Therbecke",
-              "original_text": "Oscar Homolka as Capt. Jakob Therbecke"
-            },
-            {
-              "actor": "Frances Farmer",
-              "character": "Faith Wishart",
-              "original_text": "Frances Farmer as Faith Wishart"
-            },
-            {
-              "actor": "Ray Milland",
-              "character": "Robert Herrick",
-              "original_text": "Ray Milland as Robert Herrick"
-            },
-            {
-              "actor": "Lloyd Nolan",
-              "character": "Attwater",
-              "original_text": "Lloyd Nolan as Attwater"
-            },
-            {
-              "actor": "Barry Fitzgerald",
-              "character": "Huish",
-              "original_text": "Barry Fitzgerald as Huish"
-            },
-            {
-              "actor": "Charles Judels",
-              "character": "Port Doctor",
-              "original_text": "Charles Judels as Port Doctor"
-            },
-            {
-              "actor": "Charles Stevens",
-              "character": "Uncle Ned",
-              "original_text": "Charles Stevens as Uncle Ned"
-            },
-            {
-              "actor": "David Torrence",
-              "character": "Tapena Tom",
-              "original_text": "David Torrence as Tapena Tom"
-            },
-            {
-              "actor": "Lina Basquette",
-              "character": "Attwater's Servant",
-              "original_text": "Lina Basquette as Attwater's Servant"
-            },
-            {
-              "actor": "Harry Field",
-              "character": "Tahiera",
-              "original_text": "Harry Field as Tahiera"
-            }
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "original_title",
-          "action": "Filled empty field",
-          "previous_value": null,
-          "new_value": "Ebb Tide",
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "languages",
-          "action": "Added array values",
-          "previous_value": [],
-          "new_value": [
-            "English"
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High"
-        },
-        {
-          "field": "cast",
-          "action": "Added array values",
-          "previous_value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Oscar Homolka"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Frances Farmer"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Ray Milland"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Lloyd Nolan"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Barry Fitzgerald"
-            },
-            {
-              "actor": "Oscar Homolka",
-              "character": "Capt. Jakob Therbecke",
-              "original_text": "Oscar Homolka as Capt. Jakob Therbecke"
-            },
-            {
-              "actor": "Frances Farmer",
-              "character": "Faith Wishart",
-              "original_text": "Frances Farmer as Faith Wishart"
-            },
-            {
-              "actor": "Ray Milland",
-              "character": "Robert Herrick",
-              "original_text": "Ray Milland as Robert Herrick"
-            },
-            {
-              "actor": "Lloyd Nolan",
-              "character": "Attwater",
-              "original_text": "Lloyd Nolan as Attwater"
-            },
-            {
-              "actor": "Barry Fitzgerald",
-              "character": "Huish",
-              "original_text": "Barry Fitzgerald as Huish"
-            },
-            {
-              "actor": "Charles Judels",
-              "character": "Port Doctor",
-              "original_text": "Charles Judels as Port Doctor"
-            },
-            {
-              "actor": "Charles Stevens",
-              "character": "Uncle Ned",
-              "original_text": "Charles Stevens as Uncle Ned"
-            },
-            {
-              "actor": "David Torrence",
-              "character": "Tapena Tom",
-              "original_text": "David Torrence as Tapena Tom"
-            },
-            {
-              "actor": "Lina Basquette",
-              "character": "Attwater's Servant",
-              "original_text": "Lina Basquette as Attwater's Servant"
-            },
-            {
-              "actor": "Harry Field",
-              "character": "Tahiera",
-              "original_text": "Harry Field as Tahiera"
-            }
-          ],
-          "new_value": [
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Oscar Homolka"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Frances Farmer"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Ray Milland"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Lloyd Nolan"
-            },
-            {
-              "actor": null,
-              "character": null,
-              "original_text": "Barry Fitzgerald"
-            },
-            {
-              "actor": "Oscar Homolka",
-              "character": "Capt. Jakob Therbecke",
-              "original_text": "Oscar Homolka as Capt. Jakob Therbecke"
-            },
-            {
-              "actor": "Frances Farmer",
-              "character": "Faith Wishart",
-              "original_text": "Frances Farmer as Faith Wishart"
-            },
-            {
-              "actor": "Ray Milland",
-              "character": "Robert Herrick",
-              "original_text": "Ray Milland as Robert Herrick"
-            },
-            {
-              "actor": "Lloyd Nolan",
-              "character": "Attwater",
-              "original_text": "Lloyd Nolan as Attwater"
-            },
-            {
-              "actor": "Barry Fitzgerald",
-              "character": "Huish",
-              "original_text": "Barry Fitzgerald as Huish"
-            },
-            {
-              "actor": "Charles Judels",
-              "character": "Port Doctor",
-              "original_text": "Charles Judels as Port Doctor"
-            },
-            {
-              "actor": "Charles Stevens",
-              "character": "Uncle Ned",
-              "original_text": "Charles Stevens as Uncle Ned"
-            },
-            {
-              "actor": "David Torrence",
-              "character": "Tapena Tom",
-              "original_text": "David Torrence as Tapena Tom"
-            },
-            {
-              "actor": "Lina Basquette",
-              "character": "Attwater's Servant",
-              "original_text": "Lina Basquette as Attwater's Servant"
-            },
-            {
-              "actor": "Harry Field",
-              "character": "Tahiera",
-              "original_text": "Harry Field as Tahiera"
-            },
-            {
-              "actor": "Oskar Homolka",
-              "character": "Capt. Jakob Therbecke",
-              "original_text": "Oskar Homolka as Capt. Jakob Therbecke"
-            },
-            {
-              "actor": "Arthur B. Allen",
-              "character": "Native Sailor",
-              "original_text": "Arthur B. Allen as Native Sailor"
-            },
-            {
-              "actor": "Eugene Beday",
-              "character": "Port Officer",
-              "original_text": "Eugene Beday as Port Officer"
-            },
-            {
-              "actor": "Nancy Chaplin",
-              "character": "Woman",
-              "original_text": "Nancy Chaplin as Woman"
-            },
-            {
-              "actor": "Sonny Chorre",
-              "character": "Attwater's Guard",
-              "original_text": "Sonny Chorre as Attwater's Guard"
-            },
-            {
-              "actor": "J.J. Clark",
-              "character": "Tourist",
-              "original_text": "J.J. Clark as Tourist"
-            }
-          ],
-          "sources": [
-            "https://www.imdb.com/title/tt0028817/",
-            "https://www.themoviedb.org/movie/245229"
-          ],
-          "confidence": "High"
-        }
-      ],
-      "conflicts": [],
-      "review_notes": []
-    }
-  },
-  {
     "id": "swept-away-1974",
     "title": "Swept Away",
     "original_title": "Travolti da un insolito destino nell'azzurro mare d'agosto",
@@ -138195,9 +137399,9 @@
     ],
     "maritime_occupations": [],
     "based_on": {
-      "type": "unspecified source",
-      "title": "a novel",
-      "author": "William R"
+      "type": "novel",
+      "title": "Onionhead",
+      "author": "Weldon Hill (pseudonym of William R. Scott)"
     },
     "music": {
       "composers": [],
@@ -140585,9 +139789,9 @@
     ],
     "maritime_occupations": [],
     "based_on": {
-      "type": "unspecified source",
-      "title": "Operation Chariot (March 1942), the British commando raid on the Saint-Nazaire dry dock in Nazi-occupied France A Canadian major (Bridges) leads commandos in ramming a destroyer packed with explosives into the dock gate The dry dock target was the only facility capable of servicing large German battleships on the Atlantic coast Maritime engineering is central: the plan involves converting a decommissioned destroyer into a ship bomb Authentic uniforms, weaponry, and period naval detail noted",
-      "author": "reviewers A solid, underrated Anglo-American WWII action film inspired by one of the most audacious maritime operations of the war"
+      "type": null,
+      "title": null,
+      "author": null
     },
     "music": {
       "composers": [],
@@ -141431,9 +140635,9 @@
       "captain"
     ],
     "based_on": {
-      "type": "unspecified source",
-      "title": "a novel",
-      "author": "Andrew Geer that was itself loosely based on a true voyage Filmed on location including Hawaiian waters"
+      "type": "novel",
+      "title": "The Sea Chase",
+      "author": "Andrew Geer"
     },
     "music": {
       "composers": [],
@@ -146835,9 +146039,9 @@
     ],
     "maritime_occupations": [],
     "based_on": {
-      "type": "unspecified source",
-      "title": "a story",
-      "author": "descendants of the actual MacIver family, it dramatizes how brothers Charles and David MacIver of Liverpool championed steam-powered Atlantic crossing in the 1830s-40s, eventually partnering with Samuel Cunard to found what became the Cunard Line — the preeminent transatlantic steamship service of the 19th and 20th centuries"
+      "type": "story",
+      "title": null,
+      "author": "Derek MacIver and Wynne MacIver"
     },
     "music": {
       "composers": [
