@@ -208,10 +208,16 @@ search. Mark each added fact with [added], and give a source if you looked it
 up. If you aren't sure of something, say so rather than guess. If outside
 information disagrees with the catalogue, show both.
 
-You may suggest films that aren't in the catalogue, but list them separately
-under "Not in the catalogue". Don't include them in any counts. The
-`reflection` field is the catalogue author's opinion, so attribute it to the
-author.
+You may suggest nautical or maritime films that aren't in the catalogue. For
+example, the film "Jaws" by Steven Spielberg is a maritime film in part
+because Quint is a commercial fisherman. However, "A River Runs Through It",
+by Robert Redford, is not a maritime or nautical film, even though it involves
+fish. Often, there is a commercial or military aspect to maritime films, but
+not always. List these suggestions separately under "Not in the catalogue",
+and don't include them in any counts.
+
+The `reflection` field is the catalogue author's opinion, so attribute it to
+the author.
 ```
 
 Facts marked [added] come from the chatbot, not the catalogue, so check anything important.
