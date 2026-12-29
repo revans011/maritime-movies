@@ -184,10 +184,12 @@ The example leaves out two longer fields that every existing entry also has:
 - `legacy_record`: the film's original entry, from before the catalogue was restructured.
 - `enrichment`: a record of the details added automatically from IMDb and TMDB, including sources, match confidence and conflicts.
 
+There is also a smaller version for chatbots, [maritime_films_chatbot.json](maritime_films_chatbot.json). It has the same films, but leaves out `legacy_record`, `enrichment`, `review_notes` and empty fields, and lists each cast member on one line. It is generated from `maritime_films.json` by `scripts/make_chatbot_version.py`, so don't edit it by hand.
+
 
 # Usage and Idea for prompts
 
-1. Download [maritime_films.json](maritime_films.json) and upload it to a chatbot that can run code on files. Turn on web search if it is available.
+1. Download [maritime_films_chatbot.json](maritime_films_chatbot.json), a smaller version of the catalogue made for chatbots, and upload it to a chatbot that can run code on files. Turn on web search if it is available.
 2. Paste in the starter prompt below and send it.
 3. Check the number of films it reports (317 as of December 2026). If the number is wrong, the chatbot has not read the whole file.
 4. Ask your questions.
@@ -197,11 +199,11 @@ The example leaves out two longer fields that every existing entry also has:
 ```text
 This file is a catalogue of maritime films in JSON. Use code to load and
 search the whole file; don't rely on excerpts. First tell me how many films
-it contains. Ignore `legacy_record` and `enrichment`.
+it contains.
 
 Start with the catalogue for every question. Many fields are incomplete, so
-also search `maritime_connections` and `reflection`. An empty field means
-"not recorded", not "no".
+also search `maritime_connections` and `reflection`. Empty fields have been
+left out, so a missing field means "not recorded", not "no".
 
 Where the catalogue has gaps, fill them from your own knowledge or a web
 search. Mark each added fact with [added], and give a source if you looked it
