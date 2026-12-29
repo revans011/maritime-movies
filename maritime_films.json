@@ -68229,10 +68229,12 @@
     "historical_periods": [],
     "historical_figures": [],
     "maritime_categories": [
-      "Shipwreck"
+      "Shipwreck",
+      "Wrecking"
     ],
     "maritime_topics": [
-      "salvage"
+      "salvage",
+      "wrecking"
     ],
     "vessels": [],
     "bodies_of_water": [],
@@ -144592,7 +144594,8 @@
     "maritime_categories": [
       "Piracy",
       "Shipwreck",
-      "Lighthouse and lifesaving"
+      "Lighthouse and lifesaving",
+      "Wrecking"
     ],
     "maritime_topics": [
       "wrecking"
@@ -144802,7 +144805,8 @@
     "maritime_categories": [
       "Shipwreck",
       "Coastal community",
-      "Maritime law and crime"
+      "Maritime law and crime",
+      "Wrecking"
     ],
     "maritime_topics": [
       "wrecking"

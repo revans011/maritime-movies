@@ -119,7 +119,7 @@ Replace the sample objects in `cast`, `vessels`, `awards` and `watch_links`, or 
 - `release_date`: `YYYY-MM-DD` or `null`. Put partial dates, or details such as country, in `release_date_notes`
 - `awards[].result`: `Won`, `Nominated`, `Finalist`, `Honored` or `null`
 - `maritime_categories`: only these values:
-  Naval warfare, Merchant shipping, Fishing, Whaling, Piracy, Exploration, Ocean voyage, Ocean survival, Shipwreck, Maritime disaster, Yachting and recreation, Maritime labor, Immigration and passage, Coastal community, Lighthouse and lifesaving, Submarine operations, Offshore industry, River and inland navigation, Maritime law and crime, Colonization and imperial expansion, Marine science and conservation, Mutiny, Slavery, Other maritime subject
+  Naval warfare, Merchant shipping, Fishing, Whaling, Piracy, Exploration, Ocean voyage, Ocean survival, Shipwreck, Maritime disaster, Yachting and recreation, Maritime labor, Immigration and passage, Coastal community, Lighthouse and lifesaving, Submarine operations, Offshore industry, River and inland navigation, Maritime law and crime, Colonization and imperial expansion, Marine science and conservation, Mutiny, Slavery, Wrecking, Other maritime subject
 - `film_type`, `genres`, `historical_periods`, `maritime_topics`, `maritime_occupations`: reuse values already in the catalogue where one fits (for example `Science Fiction`, not `Sci-Fi`)
 - `legacy_record` and `enrichment`: leave empty as shown for new entries, and don't edit them in existing ones
 
