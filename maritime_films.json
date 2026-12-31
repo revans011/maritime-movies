@@ -144852,5 +144852,195 @@
       "conflicts": [],
       "review_notes": []
     }
+  },
+  {
+    "id": "phantom-ship-1935",
+    "title": "Phantom Ship",
+    "original_title": "The Mystery of the Mary Celeste",
+    "year": 1935,
+    "release_date": "1935-11-14",
+    "release_date_notes": "November 14, 1935 (UK) per Wikipedia; AllMovie gives April 27, 1935",
+    "film_type": "Feature film",
+    "runtime_minutes": 80,
+    "countries": [
+      "United Kingdom"
+    ],
+    "languages": [
+      "English"
+    ],
+    "studios": [
+      "Hammer Film Productions"
+    ],
+    "directors": [
+      "Denison Clift"
+    ],
+    "writers": [
+      "Denison Clift",
+      "Charles Larkworthy"
+    ],
+    "cast": [
+      {
+        "actor": "Bela Lugosi",
+        "character": "Anton Lorenzen / A. Gottlieb",
+        "original_text": "Bela Lugosi as Anton Lorenzen / A. Gottlieb"
+      },
+      {
+        "actor": "Shirley Grey",
+        "character": "Sarah Briggs",
+        "original_text": "Shirley Grey as Sarah Briggs"
+      },
+      {
+        "actor": "Arthur Margetson",
+        "character": "Capt. Benjamin Briggs",
+        "original_text": "Arthur Margetson as Capt. Benjamin Briggs"
+      },
+      {
+        "actor": "Edmund Willard",
+        "character": "Toby Bilson",
+        "original_text": "Edmund Willard as Toby Bilson"
+      },
+      {
+        "actor": "Dennis Hoey",
+        "character": "Tom Goodschard",
+        "original_text": "Dennis Hoey as Tom Goodschard"
+      },
+      {
+        "actor": "George Mozart",
+        "character": "Tommy Duggan",
+        "original_text": "George Mozart as Tommy Duggan"
+      },
+      {
+        "actor": "Johnnie Schofield",
+        "character": "Peter Tooley",
+        "original_text": "Johnnie Schofield as Peter Tooley"
+      },
+      {
+        "actor": "Gunner Moir",
+        "character": "Ponta Katz",
+        "original_text": "Gunner Moir as Ponta Katz"
+      },
+      {
+        "actor": "Ben Welden",
+        "character": "'Sailor' Hoffman",
+        "original_text": "Ben Welden as 'Sailor' Hoffman"
+      },
+      {
+        "actor": "Clifford McLaglen",
+        "character": "Capt. Jim Morehead",
+        "original_text": "Clifford McLaglen as Capt. Jim Morehead"
+      },
+      {
+        "actor": "Bruce Gordon",
+        "character": "Olly Deveau",
+        "original_text": "Bruce Gordon as Olly Deveau"
+      },
+      {
+        "actor": "Gibson Gowland",
+        "character": "Andy Gilling",
+        "original_text": "Gibson Gowland as Andy Gilling"
+      },
+      {
+        "actor": "Terence De Marney",
+        "character": "Charlie Kaye",
+        "original_text": "Terence De Marney as Charlie Kaye"
+      },
+      {
+        "actor": "J. Edgar Pierce",
+        "character": "Arian Harbens",
+        "original_text": "J. Edgar Pierce as Arian Harbens"
+      },
+      {
+        "actor": "Herbert Cameron",
+        "character": "Volkerk Grot",
+        "original_text": "Herbert Cameron as Volkerk Grot"
+      },
+      {
+        "actor": "Wilfred Essex",
+        "character": "Horatio Sprague",
+        "original_text": "Wilfred Essex as Horatio Sprague"
+      },
+      {
+        "actor": "James Carew",
+        "character": "James Winchester",
+        "original_text": "James Carew as James Winchester"
+      },
+      {
+        "actor": "Monti DeLyle",
+        "character": "Portunato",
+        "original_text": "Monti DeLyle as Portunato"
+      },
+      {
+        "actor": "Alec Fraser",
+        "character": "Commander Mahon",
+        "original_text": "Alec Fraser as Commander Mahon"
+      }
+    ],
+    "genres": [
+      "Drama",
+      "Horror",
+      "Mystery"
+    ],
+    "historical_periods": [
+      "Nineteenth century"
+    ],
+    "historical_figures": [
+      "Benjamin Briggs"
+    ],
+    "maritime_categories": [
+      "Ocean voyage",
+      "Maritime law and crime"
+    ],
+    "maritime_topics": [
+      "maritime mystery"
+    ],
+    "vessels": [
+      {
+        "name": "Mary Celeste",
+        "type": "sailing ship",
+        "fictional": false,
+        "original_text": null
+      }
+    ],
+    "bodies_of_water": [
+      "Atlantic"
+    ],
+    "ports_and_locations": [
+      "New York"
+    ],
+    "maritime_occupations": [
+      "captain",
+      "sailor"
+    ],
+    "based_on": {
+      "type": null,
+      "title": null,
+      "author": null
+    },
+    "music": {
+      "composers": [],
+      "songs_or_themes": [],
+      "notes": []
+    },
+    "awards": [],
+    "watch_links": [],
+    "maritime_connections": "An imagined explanation of the Mary Celeste, the real ship found adrift and deserted in the Atlantic in 1872. In the film, the crew are killed off one by one during the voyage. The schooner Mary B Mitchell was used as the Mary Celeste.",
+    "reflection": "There are scenes of real sailing, which is fun to watch. It's also fun to watch Bela Lugosi act as a one-armed bosun. He does not do any bosun-type things on the ship, though. The film is a little choppy. I was not always sure where it was going. For example, the captain leaves his wife locked in their cabin and tell her to wait there. A little while later we learn they are both missing from the ship, and we never saw it happen.",
+    "review_notes": [
+      "Drafted from Wikipedia: https://en.wikipedia.org/wiki/The_Mystery_of_the_Mary_Celeste",
+      "Released in the US as Phantom Ship, which is also the primary title on IMDb (tt0026759)",
+      "Runtime differs by source: 80 minutes on Wikipedia, 62 minutes on IMDb. The 62-minute US version is believed to be the only one that survives",
+      "Dennis Hoey's character is 'Tom Goodschard' on Wikipedia and 'Tom Goodschild' on IMDb"
+    ],
+    "legacy_record": {},
+    "enrichment": {
+      "status": null,
+      "processed_at": null,
+      "match": {},
+      "sources": [],
+      "field_provenance": {},
+      "changes": [],
+      "conflicts": [],
+      "review_notes": []
+    }
   }
 ]
