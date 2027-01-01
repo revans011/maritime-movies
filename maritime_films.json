@@ -145042,5 +145042,118 @@
       "conflicts": [],
       "review_notes": []
     }
+  },
+  {
+    "id": "the-boat-1921",
+    "title": "The Boat",
+    "original_title": "The Boat",
+    "year": 1921,
+    "release_date": "1921-11-10",
+    "release_date_notes": "November 10, 1921 per Wikipedia and Silent Era, which do not give the country",
+    "film_type": "Short film",
+    "runtime_minutes": 23,
+    "countries": [
+      "United States of America"
+    ],
+    "languages": [
+      "No Language"
+    ],
+    "studios": [
+      "Comique Film Corporation"
+    ],
+    "directors": [
+      "Buster Keaton",
+      "Edward F. Cline"
+    ],
+    "writers": [
+      "Buster Keaton",
+      "Edward F. Cline"
+    ],
+    "cast": [
+      {
+        "actor": "Buster Keaton",
+        "character": "The Boat Builder",
+        "original_text": "Buster Keaton as The Boat Builder"
+      },
+      {
+        "actor": "Sybil Seely",
+        "character": "His Wife (uncredited)",
+        "original_text": "Sybil Seely as His Wife (uncredited)"
+      },
+      {
+        "actor": "Edward F. Cline",
+        "character": "SOS Receiver (uncredited)",
+        "original_text": "Edward F. Cline as SOS Receiver (uncredited)"
+      }
+    ],
+    "genres": [
+      "Comedy",
+      "Family",
+      "Short"
+    ],
+    "historical_periods": [],
+    "historical_figures": [],
+    "maritime_categories": [
+      "Yachting and recreation",
+      "Ocean survival",
+      "Shipwreck"
+    ],
+    "maritime_topics": [
+      "ship construction",
+      "sea storms"
+    ],
+    "vessels": [
+      {
+        "name": "Damfino",
+        "type": "boat",
+        "fictional": true,
+        "original_text": null
+      }
+    ],
+    "bodies_of_water": [
+      "Pacific"
+    ],
+    "ports_and_locations": [
+      "Venice, California"
+    ],
+    "maritime_occupations": [],
+    "based_on": {
+      "type": null,
+      "title": null,
+      "author": null
+    },
+    "music": {
+      "composers": [],
+      "songs_or_themes": [],
+      "notes": []
+    },
+    "awards": [],
+    "watch_links": [
+      {
+        "url": "https://archive.org/details/TheBoat",
+        "platform": "Internet Archive",
+        "notes": "Public domain in the US"
+      }
+    ],
+    "maritime_connections": "A man builds a boat, the Damfino, inside his house and takes his family to sea in it. The launch goes wrong, they pass under the low bridges of the Venice, California canals with a folding mast and funnels, and a storm on the Pacific sinks the boat. Two 35-foot boats were built for the production, one to float and one to sink.",
+    "reflection": "I watched this on YouTube, and that version did not have sound. It's really a nice piece of early maritime film in the sense that it is a comedy, and there don't seem to be many early maritime comedies, like using a bathtub for a lifeboat. It's also worth reading the Wikipedia page for this film, because it explains how some of the scenes were shot--they were more complicated than I expected for an early, 23-minute film. For example, the boat launching sequence required building two identical 35-foot boats. The mast-and-smokestack lowering system is fun to watch. Also, when a character is accidentally put in the stack, watch Buster Keaton palpate the stack the way doctors used to palpate clients during routine abdominal exams.",
+    "review_notes": [
+      "Drafted from Wikipedia: https://en.wikipedia.org/wiki/The_Boat_(1921_film)",
+      "Silent film with English intertitles",
+      "Studio is from Silent Era (https://www.silentera.com/PSFL/data/B/Boat1921.html); Wikipedia does not name a production company",
+      "Distributor differs within Wikipedia: First National Pictures in the infobox, Metro Pictures in the release section. Silent Era gives Associated First National Pictures",
+      "Runtime differs by source: 23 minutes on Wikipedia and IMDb (tt0011984), 26 minutes on the Internet Archive"
+    ],
+    "legacy_record": {},
+    "enrichment": {
+      "status": null,
+      "processed_at": null,
+      "match": {},
+      "sources": [],
+      "field_provenance": {},
+      "changes": [],
+      "conflicts": [],
+      "review_notes": []
+    }
   }
 ]
